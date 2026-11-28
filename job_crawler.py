@@ -16,7 +16,7 @@ Key Upgrades:
    - Waits 65s on HTTP 429 so the per-minute quota window resets cleanly.
    - Circuit Breaker: Stops AI stage immediately after 3 consecutive 429 batch failures, saving progress safely.
 4. Strict YOE & Anti-Guessing Guard:
-   - Rejects pages with < 150 chars description and postings requiring min YOE > config max_yoe (allows 1-3, rejects 3+, 3-5).
+   - Uses job-detail content signals to trigger rendered-page fetching and rejects postings requiring min YOE > config max_yoe.
 """
 
 import os
@@ -1026,8 +1026,23 @@ def extract_clean_text_from_soup(soup):
     return extracted_text, detected_loc
 
 
+def has_meaningful_job_details(text):
+    text = str(text or "").strip()
+    if len(text) < 150:
+        return False
+
+    detail_signals = re.compile(
+        r"\brequirements?\b|\bqualifications?\b|\bwhat\s+you['’]ll\s+do\b|"
+        r"\bwhat\s+you\s+bring\b|\bresponsibilities\b|\bwho\s+you\s+are\b|"
+        r"\babout\s+the\s+role\b|\bskills?\b|\bexperience\b|\byears?\s+of\b|"
+        r"\bb\.?sc\.?\b|\bdegrees?\b|דרישות|כישורים|תיאור\s+התפקיד|ניסיון|שנות\s+ניסיון",
+        re.IGNORECASE,
+    )
+    return bool(detail_signals.search(text))
+
+
 def fetch_job_details(job):
-    if len(job.get("requirements_text", "")) >= 200:
+    if has_meaningful_job_details(job.get("requirements_text", "")):
         return job
 
     url = job["url"]
@@ -1054,7 +1069,10 @@ def fetch_missing_details_with_playwright(jobs_list, max_pages=80, diagnostics=N
     if not PLAYWRIGHT_AVAILABLE:
         return jobs_list
 
-    eligible = [j for j in jobs_list if len(j.get("requirements_text", "")) < 150]
+    eligible = [
+        j for j in jobs_list
+        if not has_meaningful_job_details(j.get("requirements_text", ""))
+    ]
     if diagnostics is not None:
         record_playwright_detail_cap(diagnostics, len(eligible), max_pages)
     missing = eligible[:max_pages]
@@ -1074,7 +1092,13 @@ def fetch_missing_details_with_playwright(jobs_list, max_pages=80, diagnostics=N
                     page.wait_for_timeout(2500)
                     soup = BeautifulSoup(page.content(), "html.parser")
                     txt, loc = extract_clean_text_from_soup(soup)
-                    if len(txt) > len(job.get("requirements_text", "")):
+                    current_text = job.get("requirements_text", "")
+                    current_has_details = has_meaningful_job_details(current_text)
+                    rendered_has_details = has_meaningful_job_details(txt)
+                    if (
+                        (rendered_has_details and not current_has_details)
+                        or (rendered_has_details == current_has_details and len(txt) > len(current_text))
+                    ):
                         job["requirements_text"] = txt
                     if loc != "Unspecified":
                         job["page_location"] = loc
@@ -1117,12 +1141,14 @@ def batch_verify_jobs_with_ai(jobs_batch):
     for idx, j in enumerate(jobs_batch, 1):
         snippet = j.get("requirements_text", "").strip()
         loc = j.get("page_location", "Unspecified")
+        has_job_details = has_meaningful_job_details(snippet)
         items_text.append(
             f"=== Job #{idx} ===\n"
             f"Company: {j['company']}\n"
             f"Title: {j['title']}\n"
             f"URL: {j['url']}\n"
             f"Detected Page Location: {loc}\n"
+            f"Job-specific details detected: {'yes' if has_job_details else 'no'}\n"
             f"Full Job Description & Requirements:\n{snippet[:3500]}\n"
         )
 
@@ -1130,11 +1156,11 @@ def batch_verify_jobs_with_ai(jobs_batch):
         "   - Because max_yoe is 2 or less, STRICTLY REJECT titles indicating mid/senior/leadership seniority "
         "(Mid-level, Senior, Sr, Lead, Leader, Staff, Principal, Manager, Architect, Director, Head of, VP, Chief, ראש צוות), "
         "even when the description states no years requirement.\n"
-        "   - For a non-senior technical posting that does not state any minimum years requirement "
+        "   - When Job-specific details detected is yes, for a non-senior technical posting that does not state any minimum years requirement "
         "(for example it lists only a degree or skills such as B.Sc., Python, or React), set "
         "is_matching_yoe to true for the configured 0-2 YOE range; do not reject it for missing a year count.\n\n"
         if max_yoe <= 2 else
-        "   - If a non-senior technical posting does not state a minimum number of years, do not reject it "
+        "   - When Job-specific details detected is yes, if a non-senior technical posting does not state a minimum number of years, do not reject it "
         "for missing that information; use the other experience evidence against the configured range.\n\n"
     )
     prompt = (
@@ -1151,6 +1177,11 @@ def batch_verify_jobs_with_ai(jobs_batch):
         f"   - MUST accept candidates within {min_yoe} to {max_yoe} years of experience ({student_clause}).\n"
         f"   - Ranges whose MINIMUM is <= {max_yoe} (such as '1-3 years' or '2-3 years') ARE ALLOWED.\n"
         f"   - STRICTLY REJECT any posting whose MINIMUM required experience is >= {max_yoe + 1} years (e.g. '3+ years', '3-5 years', 'at least 3 years', '4+ years', '5+ years').\n\n"
+        "   - If Job-specific details detected is no, the available text is incomplete or boilerplate; absence of requirements "
+        "is NOT evidence that the role accepts 0 YOE. Approve only when the title explicitly identifies an entry-level, "
+        "junior, graduate, student, or intern role (and all other criteria pass). Otherwise reject as unverified, "
+        "especially specialized titles such as Threat Security Researcher or Cloud Security Researcher. "
+        "Do not infer junior eligibility from a non-senior title alone.\n\n"
         f"{yoe_guidance}"
         f"4. Target Location (is_matching_location):\n"
         f"   - {location_clause}\n\n"
@@ -1546,11 +1577,6 @@ def main():
 
         for job in fetched_candidates:
             txt = job.get("requirements_text", "").strip()
-            if len(txt) < 150:
-                print(f"  [X] SKIPPED (No readable description): {job['company']} - {job['title']}")
-                diagnostics["filtering"]["skipped_short_description"] += 1
-                record_rejected_candidate(diagnostics, job, "description_gate", "Description shorter than 150 characters")
-                continue
             if should_reject_pre_ai_location(job):
                 print(
                     f"  [X] REJECTED (Explicit non-{TARGET_LOCATION} job location: "

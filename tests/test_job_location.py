@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from bs4 import BeautifulSoup
 
@@ -15,6 +15,7 @@ from job_crawler import (
     extract_candidates_from_soup,
     extract_clean_text_from_soup,
     has_excessive_min_yoe,
+    has_meaningful_job_details,
     has_explicit_target_location,
     is_explicit_non_target_location,
     is_title_candidate,
@@ -311,6 +312,80 @@ class JobLocationTests(unittest.TestCase):
         self.assertFalse(has_excessive_min_yoe("Requires 2-3 years of experience", 2))
         self.assertTrue(has_excessive_min_yoe("Requires 3-5 years of experience", 2))
         self.assertTrue(has_excessive_min_yoe("Requires 3+ years of experience", 2))
+
+    def test_upwind_researcher_requirements_are_rejected_by_experience_gate(self):
+        requirements = (
+            "5+ years of experience in threat research, including threat hunting, "
+            "incident response or detection engineering",
+            "5+ years in security research, cloud security, or DevSecOps",
+        )
+
+        for text in requirements:
+            with self.subTest(text=text):
+                self.assertTrue(has_excessive_min_yoe(text, 2))
+
+    def test_long_boilerplate_is_unmeaningful_and_still_triggers_playwright(self):
+        boilerplate = "We build products and support our global teams. " * 35
+        self.assertGreater(len(boilerplate), 1200)
+        self.assertFalse(has_meaningful_job_details(boilerplate))
+
+        page = MagicMock()
+        page.content.return_value = f"<html><body>{boilerplate}</body></html>"
+        playwright = MagicMock()
+        browser = playwright.chromium.launch.return_value
+        context = browser.new_context.return_value
+        playwright_manager = MagicMock()
+        playwright_manager.__enter__.return_value = playwright
+
+        job = {
+            "company": "Example",
+            "title": "Cloud Security Researcher",
+            "url": "https://example.com/jobs/researcher",
+            "requirements_text": boilerplate,
+        }
+        response = MagicMock(status_code=200, text=f"<html><body>{boilerplate}</body></html>")
+        with (
+            patch("job_crawler.requests.get", return_value=response) as request,
+            patch.object(job_crawler, "PLAYWRIGHT_AVAILABLE", True),
+            patch.object(job_crawler, "sync_playwright", return_value=playwright_manager, create=True),
+            patch("job_crawler._setup_fast_playwright_page", return_value=page),
+        ):
+            job_crawler.fetch_job_details(job)
+            self.assertTrue(request.called)
+            self.assertFalse(has_meaningful_job_details(job["requirements_text"]))
+
+            job_crawler.fetch_missing_details_with_playwright([job], max_pages=1)
+
+        page.goto.assert_called_once_with(
+            job["url"],
+            wait_until="domcontentloaded",
+            timeout=10000,
+        )
+
+    def test_missing_job_details_are_flagged_for_ai_without_python_rejection(self):
+        response = {
+            "candidates": [{
+                "content": {
+                    "parts": [{
+                        "text": json.dumps({"evaluations": []})
+                    }]
+                }
+            }]
+        }
+        boilerplate = "We build products and support our global teams. " * 35
+        with patch("job_crawler.call_gemini_with_retries", return_value=response) as gemini_call:
+            batch_verify_jobs_with_ai([{
+                "company": "Example",
+                "title": "Threat Security Researcher",
+                "url": "https://example.com/jobs/threat-researcher",
+                "requirements_text": boilerplate,
+            }])
+
+        prompt = gemini_call.call_args.args[0]["contents"][0]["parts"][0]["text"]
+        self.assertIn("Job-specific details detected: no", prompt)
+        self.assertIn("Approve only when the title explicitly identifies an entry-level", prompt)
+        self.assertIn("Threat Security Researcher", prompt)
+        self.assertIn("absence of requirements is NOT evidence", prompt)
 
     def test_title_filter_rejects_seniority_and_configured_excluded_roles(self):
         for title in ("Senior Backend Engineer", "Lead Software Engineer"):
