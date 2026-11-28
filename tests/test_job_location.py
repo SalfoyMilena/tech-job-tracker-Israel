@@ -449,10 +449,24 @@ class JobLocationTests(unittest.TestCase):
                     f"https://jobs.example.com/jobs/{title.lower().replace(' ', '-')}",
                 ))
 
+        self.assertFalse(is_title_candidate(
+            "Technical Policy Researcher",
+            "https://jobs.example.com/jobs/technical-policy-researcher",
+        ))
+        self.assertFalse(is_title_candidate(
+            "Policy Researcher",
+            "https://jobs.example.com/jobs/policy-researcher",
+        ))
         self.assertTrue(is_title_candidate(
             "Data Analyst",
             "https://jobs.example.com/jobs/data-analyst",
         ))
+
+    def test_run_diagnostic_timestamp_is_timezone_aware_utc(self):
+        timestamp = new_run_diagnostics(1)["timestamp"]
+
+        self.assertTrue(timestamp.endswith("+00:00"))
+        self.assertIsNotNone(job_crawler.datetime.fromisoformat(timestamp).tzinfo)
 
     def test_seniority_yoe_checks_are_enforced_after_batch_ai_response(self):
         response = {

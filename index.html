@@ -1148,7 +1148,14 @@
       const locationRejected = Array.isArray(report.location_rejected_sample) ? report.location_rejected_sample : [];
       const yoeRejected = Array.isArray(report.yoe_rejected_sample) ? report.yoe_rejected_sample : [];
       const spaFailures = Array.isArray(report.spa_failures_sample) ? report.spa_failures_sample : [];
-      const runDate = report.timestamp ? new Date(report.timestamp).toLocaleString('he-IL') : 'לא ידוע';
+      const runTimestamp = parseUtcTimestamp(report.timestamp);
+      const runDate = runTimestamp
+        ? new Intl.DateTimeFormat('he-IL', {
+          timeZone: 'Asia/Jerusalem',
+          dateStyle: 'short',
+          timeStyle: 'short'
+        }).format(runTimestamp)
+        : 'לא ידוע';
       const auditStatus = report.audit_status || 'לא זמין';
       const runStatus = report.status || 'לא ידוע';
       const breakerStatus = ai.circuit_breaker_triggered ? 'הופעל' : 'לא הופעל';
@@ -1479,13 +1486,29 @@
         .replace(/'/g, '&#039;');
     }
 
-    function formatDate(isoStr) {
+    function parseUtcTimestamp(value) {
       try {
-        const d = new Date(isoStr);
-        return `${d.getDate()}/${d.getMonth() + 1}`;
+        const timestamp = String(value || '').trim();
+        if (!timestamp) return null;
+        const hasTimezone = /(?:Z|[+-]\d{2}:?\d{2})$/i.test(timestamp);
+        const parsed = new Date(hasTimezone ? timestamp : `${timestamp}Z`);
+        return Number.isNaN(parsed.getTime()) ? null : parsed;
       } catch (e) {
-        return '';
+        return null;
       }
+    }
+
+    function formatDate(isoStr) {
+      const date = parseUtcTimestamp(isoStr);
+      if (!date) return '';
+      const parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Jerusalem',
+        day: 'numeric',
+        month: 'numeric'
+      }).formatToParts(date);
+      const day = parts.find(part => part.type === 'day')?.value;
+      const month = parts.find(part => part.type === 'month')?.value;
+      return day && month ? `${day}/${month}` : '';
     }
 
     function setTab(tab) {

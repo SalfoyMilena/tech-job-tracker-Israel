@@ -25,7 +25,7 @@ import re
 import json
 import time
 import hashlib
-from datetime import datetime
+from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -127,7 +127,7 @@ def save_json(filepath, data):
 
 def new_run_diagnostics(total_companies):
     return {
-        "timestamp": datetime.now().isoformat(),
+        "timestamp": datetime.now(timezone.utc).isoformat(),
         "status": "running",
         "companies": {
             "total": total_companies,
@@ -489,6 +489,11 @@ NON_TECH_ANALYST_TITLE_REGEX = re.compile(
     re.IGNORECASE,
 )
 
+NON_ENGINEERING_POLICY_TITLE_REGEX = re.compile(
+    r"\bpolicy\s+researcher\b|\btechnical\s+policy\b",
+    re.IGNORECASE,
+)
+
 SENIORITY_TITLE_REGEX = re.compile(
     r"\b(mid(?:[\s-]+level)?|senior|sr|lead|leader|principal|staff|architect|manager|director|vp|chief)\b|head\s+of|ראש צוות",
     re.IGNORECASE,
@@ -742,6 +747,8 @@ def is_title_candidate(title, url=""):
     if AGENCY_CATEGORY_REGEX.search(url):
         return False
     if NON_TECH_ANALYST_TITLE_REGEX.search(t):
+        return False
+    if NON_ENGINEERING_POLICY_TITLE_REGEX.search(t):
         return False
     if is_excluded_role_title(t) or is_seniority_title(t):
         return False
@@ -1676,7 +1683,7 @@ def main():
                             "location": location,
                             "url": job["url"],
                             "experience": exp_sum,
-                            "discovered_at": datetime.now().isoformat()
+                            "discovered_at": datetime.now(timezone.utc).isoformat()
                         }
                         confirmed_new_jobs.append(entry)
                         seen_hashes.add(h)
@@ -1736,7 +1743,7 @@ def main():
             print(f"[!] AI audit failed: {diagnostics['audit_error']}")
 
     diagnostics["ai"]["final_approved_count"] = len(confirmed_new_jobs)
-    diagnostics["timestamp"] = datetime.now().isoformat()
+    diagnostics["timestamp"] = datetime.now(timezone.utc).isoformat()
     diagnostics["status"] = "completed"
 
     # Newly approved jobs are persisted only after the second judge has had a chance to demote them.
