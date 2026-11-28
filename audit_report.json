@@ -1,40 +1,40 @@
 {
   "last_run": {
-    "timestamp": "2026-11-28T14:26:07.927974",
+    "timestamp": "2026-11-28T14:44:23.359108",
     "status": "completed",
     "companies": {
       "total": 338,
-      "successful_scrapes": 280,
-      "failed_scrapes": 58,
+      "successful_scrapes": 262,
+      "failed_scrapes": 76,
       "scrape_methods": {
         "ats_api": 15,
-        "html": 256,
-        "playwright": 9,
+        "html": 244,
+        "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 26,
+        "403": 25,
         "Network exception: ConnectionError": 5,
+        "SPA": 19,
+        "429": 9,
         "LinkedIn": 6,
-        "429": 2,
-        "SPA": 5,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 5,
+        "Timeout": 4,
         "HTTP error 400": 1,
         "HTTP error 520": 1,
-        "HTTP error 500": 2,
+        "HTTP error 500": 1,
         "HTTP error 491": 1,
         "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 420,
-      "unseen_candidates": 352,
+      "candidate_links_found": 386,
+      "unseen_candidates": 318,
       "skipped_short_description": 2,
-      "rejected_excessive_min_yoe": 128,
-      "rejected_location_gate": 108,
+      "rejected_excessive_min_yoe": 116,
+      "rejected_location_gate": 88,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
@@ -103,6 +103,21 @@
     ],
     "spa_failures_sample": [
       {
+        "company": "Amarel",
+        "url": "https://www.amarel.net/careers1/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Bringup",
+        "url": "https://bringup.io/come-work-with-us/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Commtact",
+        "url": "https://commtact-systems.com/career/",
+        "reason": "No job links found after rendering"
+      },
+      {
         "company": "Elbit Systems Ltd",
         "url": "https://elbitsystemscareer.com/",
         "reason": "No job links found after rendering"
@@ -111,43 +126,44 @@
         "company": "Haat",
         "url": "https://careers.haat.delivery/careers",
         "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Humanz",
-        "url": "https://www.humanz.com/careers/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Ness",
-        "url": "https://www.ness-tech.co.il/careers/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "SB0",
-        "url": "https://sb0.tech/",
-        "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 15,
+      "batches_sent": 14,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Irregular",
-          "title": "Technical Policy Researcher",
-          "url": "https://jobs.ashbyhq.com/Irregular/69966779-e3e7-4ffa-a691-329b86dbf53d",
-          "location": "Tel Aviv, Israel",
-          "experience": "No explicit minimum years of experience required for this technical policy role",
-          "text_snippet": "About Irregular\nIrregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems. We build next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI security scenarios.\n\nAs AI systems become more powerful, we focus on staying ahead of emerging threats and vulnerabilities, ensuring these transformative technologies can be deployed safely and securely.\n\n\nAbout the Role\nAs a Technical Policy researcher at Irregular, you'll tackle some of the biggest and most comple"
+          "company": "Logica-it",
+          "title": "מוביל/ת תחום DATA BI גוש דן",
+          "url": "https://logica-it.com/jobs/21523/",
+          "location": "Airport City / Gush Dan",
+          "experience": "Leader role in Data/BI without a strict minimum years requirement specified in snippet",
+          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמוביל/ת תחום DATA\nמספר משרה:\n21523\nגוש דן השפלה\nמוביל/ת תחום DATA\nמיקום: איירפורט סיטי |  מודל היבידי: יומיים מהבית\nתיאור התפקיד:\n– הובלת תחום ה-Enterprise Data בארגון, תוך חיבור בין צרכים עסקיים לפתרונות Data ו-BI.\n– הובלת פרויקטי Data ו-BI מורכבים מקצה לקצה.\n– תכנון והובלת פתרונות מידע ארגוניים המבוססים על SAP BW ו-Data Lake.\n– הובלת אינטגרציה, טיוב והרמוניזציה של נתונים ממערכות ארגוניות שונות.\n– עבודה שוטפת מול הנהלה בכירה, יחידות עסקיות, צוותי IT, צוותי פיתוח וספקים.\n– הובלת צוותים מקצועיים וק"
         },
         {
-          "company": "Irregular",
-          "title": "AI Researcher",
-          "url": "https://jobs.ashbyhq.com/Irregular/e00583a3-5fa9-4133-8d8d-5751e8f2e103",
-          "location": "Tel Aviv, Israel",
-          "experience": "No explicit minimum years of experience required, though research experience is expected",
-          "text_snippet": "About Irregular\nIrregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems. We build next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI security scenarios.\n\nAs AI systems become more powerful, we focus on staying ahead of emerging threats and vulnerabilities, ensuring these transformative technologies can be deployed safely and securely.\n\nAbout the Role\nAs an AI researcher at Irregular, you'll be at the forefront of researching advanced frontier mod"
+          "company": "Logica-it",
+          "title": "מפתח/ת COBOL Mainframe (MF) תוכנה גוש דן",
+          "url": "https://logica-it.com/jobs/21187/",
+          "location": "Rishon LeZion / Gush Dan",
+          "experience": "At least 2 years of COBOL experience",
+          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמפתח/ת COBOL Mainframe (MF)\nמספר משרה:\n21187\nגוש דן השפלה\nדרוש/ה מפתח/ת\nCOBOL Mainframe (MF)\nראשון לציון | יום עבודה מהבית\nלארגון פיננסי מוביל דרוש/ה מפתח/ת\nCOBOL MF\nלהשתלבות בצוות פיתוח האחראי על מערכות ליבה בתחום נתוני לקוחות וחשבונות\nהתפקיד כולל פיתוח ותחזוקת מערכות בסביבת\nMainframe\n, אחריות על תהליכים עסקיים ושילוב כלי\nבתהליכי הפיתוח\nתיאור התפקיד\nפיתוח ותחזוקת מערכות ליבה בתחום פרטי לקוח וחשבונות בסביבת\nCOBOL Mainframe\nניתוח אפיונים פונקציונליים, כתיבת אפיונים טכניים ותכנון בדיקות יחידה\nאיתור "
+        },
+        {
+          "company": "upwind",
+          "title": "Cloud Security Researcher Tel Aviv  ·  Full-time",
+          "url": "https://www.upwind.io/careers/co/tel-aviv/14.078/cloud-security-researcher/all",
+          "location": "Tel Aviv",
+          "experience": "Not specified, but suitable for junior/entry level research role without a senior title requirement",
+          "text_snippet": "Upwind is a next-generation cloud security platform that uses runtime context to identify and prioritize the risks that actually matter. Our eBPF-powered sensors and agentless posture discovery give us a unique view of cloud environments- from the first commit to the running workloadWe're looking for a Cloud Security Researcher to join the platform research team. This is a chance to shape the platform end to end- expand what it sees, define how it thinks about risk, and build the AI systems that act on what it findsWhat You'll DoIntegrate new systems and domains- from cloud to shift-left tooli"
+        },
+        {
+          "company": "upwind",
+          "title": "Threat Security Researcher Tel Aviv  ·  Full-time",
+          "url": "https://www.upwind.io/careers/co/tel-aviv/C6.E69/threat-security-researcher/all",
+          "location": "Tel Aviv",
+          "experience": "Not specified, non-senior title",
+          "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi"
         }
       ],
       "rejected_sample": [
@@ -232,37 +248,37 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
         }
       ],
-      "final_approved_count": 1
+      "final_approved_count": 3
     },
     "demoted_false_positives": [
       {
-        "company": "Irregular",
-        "title": "Technical Policy Researcher",
-        "url": "https://jobs.ashbyhq.com/Irregular/69966779-e3e7-4ffa-a691-329b86dbf53d",
-        "location": "Tel Aviv, Israel",
-        "experience": "No explicit minimum years of experience required for this technical policy role",
-        "text_snippet": "About Irregular\nIrregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems. We build next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI security scenarios.\n\nAs AI systems become more powerful, we focus on staying ahead of emerging threats and vulnerabilities, ensuring these transformative technologies can be deployed safely and securely.\n\n\nAbout the Role\nAs a Technical Policy researcher at Irregular, you'll tackle some of the biggest and most comple",
-        "reason": "The role 'Technical Policy Researcher' falls under policy/research rather than core target software development or AI/ML engineering roles.",
+        "company": "Logica-it",
+        "title": "מוביל/ת תחום DATA BI גוש דן",
+        "url": "https://logica-it.com/jobs/21523/",
+        "location": "Airport City / Gush Dan",
+        "experience": "Leader role in Data/BI without a strict minimum years requirement specified in snippet",
+        "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמוביל/ת תחום DATA\nמספר משרה:\n21523\nגוש דן השפלה\nמוביל/ת תחום DATA\nמיקום: איירפורט סיטי |  מודל היבידי: יומיים מהבית\nתיאור התפקיד:\n– הובלת תחום ה-Enterprise Data בארגון, תוך חיבור בין צרכים עסקיים לפתרונות Data ו-BI.\n– הובלת פרויקטי Data ו-BI מורכבים מקצה לקצה.\n– תכנון והובלת פתרונות מידע ארגוניים המבוססים על SAP BW ו-Data Lake.\n– הובלת אינטגרציה, טיוב והרמוניזציה של נתונים ממערכות ארגוניות שונות.\n– עבודה שוטפת מול הנהלה בכירה, יחידות עסקיות, צוותי IT, צוותי פיתוח וספקים.\n– הובלת צוותים מקצועיים וק",
+        "reason": "Title contains 'מוביל/ת תחום' (Leader/Head), which violates the seniority restriction for max_yoe <= 2.",
         "failed_checks": [
-          "is_target_role"
+          "is_matching_yoe"
         ]
       }
     ],
-    "conclusions": "ריצת הזחילה פעלה בהצלחה יחסית עם 280 גישות מוצלחות מתוך 338 חברות, אך סבלה מכשלים תפעוליים בדפי SPA (כדוגמת Elbit ו-Humanz) ומסינון גבוה בשערי ניסיון ומיקום (128 ו-108 דחיות בהתאמה). בנוסף, מודל ה-AI אישר משרה אחת שאינה תואמת במדויק את תפקידי היעד (Technical Policy Researcher).",
+    "conclusions": "ריצת הזחילה סובלת מאחוז כישלונות גבוה יחסית בסקריפטים (76 כישלונות מתוך 338 חברות), כאשר שגיאות 403 (25) ובעיות SPA (19) הן הגורמים המרכזיים לאובדן משרות פוטנציאליות. בנוסף, מסנני ניסיון קשיחים (116 דחיות) ומיקום (88 דחיות) מסננים נפח משמעותית אך חלקם עקב חוסר מידע מדויק בדסקריפשן.",
     "recommendations": [
-      "יש לשפר את מנגנון הרינדור לעמודי SPA (כגון Elbit Systems ו-Humanz) אשר מחזירים 0 קישורים למשרות.",
-      "יש להדק את ההנחיות למודל ה-AI (Prompting) בנוגע להגדרת תפקידי היעד, כדי למנוע אישור משרות מחקר מדיניות שאינן פיתוח או AI/ML טהור.",
-      "מומלץ לבדוק את הגדרות מסנן המיקום כדי לוודא שחברות בינלאומיות (כמו AllCloud) עם משרות בחוץ לארץ אינן נסרקות לשווא כישראליות או נדחות ביעילות גבוהה מדי מבלי לצורך."
+      "יש לשפר את התמיכה באתרים המבוססים על Single Page Application (SPA) כדי למנוע את תקלת 'No job links found' שנצפתה בחברות כמו אלביט ואחרות.",
+      "מומלץ להוסיף מנגנון מרווח השהייה (Rate Limiting / Backoff) לטיפול בשגיאות HTTP 403 ו-429 כדי לצמצם את 34 הכשלונות הקשורים לחסימות או עומס.",
+      "יש לעדכן את אלגוריתם הסינון כך שיזהה כותרות בעלות ניחוח ניהולי או בכיר (כגון 'מוביל/ת תחום') גם כאשר לא מצוין מספר שנות ניסיון מפורש, בהתאם למגבלת ה-max_yoe."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": false,
-        "is_matching_yoe": true,
+        "is_target_role": true,
+        "is_matching_yoe": false,
         "is_matching_location": true,
         "approved": false,
-        "reason": "The role 'Technical Policy Researcher' falls under policy/research rather than core target software development or AI/ML engineering roles."
+        "reason": "Title contains 'מוביל/ת תחום' (Leader/Head), which violates the seniority restriction for max_yoe <= 2."
       },
       {
         "job_index": 2,
@@ -271,334 +287,30 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Meets all criteria: single specific vacancy, matches AI/ML target role, matches 0-2 YOE range (no explicit minimum years required), and is located in Tel Aviv, Israel."
+        "reason": "Matches target role (Backend/Software), 2 years of experience matches max_yoe=2, located in Israel (Gush Dan)."
+      },
+      {
+        "job_index": 3,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Security Research falls under AI/ML or Algorithms scope, non-senior title, located in Tel Aviv, Israel, no minimum YOE specified."
+      },
+      {
+        "job_index": 4,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Threat Security Researcher is a non-senior technical role, located in Tel Aviv, Israel, no minimum YOE specified."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-11-27T12:25:32.901747",
-      "status": "completed",
-      "companies": {
-        "total": 338,
-        "successful_scrapes": 277,
-        "failed_scrapes": 61,
-        "scrape_methods": {
-          "ats_api": 15,
-          "html": 257,
-          "playwright": 5,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 26,
-          "Network exception: ConnectionError": 5,
-          "LinkedIn": 6,
-          "429": 8,
-          "SPA": 5,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 4,
-          "HTTP error 400": 1,
-          "HTTP error 202": 2,
-          "HTTP error 491": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 454,
-        "unseen_candidates": 393,
-        "skipped_short_description": 4,
-        "rejected_excessive_min_yoe": 72,
-        "rejected_location_gate": 255,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "Dialog",
-          "title": "מפתח Full Stack",
-          "page_location": "מספר משרה: 95400 / לינק ללכאן",
-          "url": "https://www.dialog.co.il/high-tech/jobs/software/full-stack-developer"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "VLSI Product Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "VLSI Product Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200695423-0865/vlsi-product-engineer?team=HRDWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Humanz",
-          "url": "https://www.humanz.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 8,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Log-On Software",
-            "title": "דרוש/ה Simulation Software Developer לארגון ביטחוני מוביל",
-            "url": "https://b.log-on.com/job/simulation-software-developer-defense/",
-            "location": "Israel",
-            "experience": "Junior/Graduate friendly (B.Sc. in Engineering required without explicit minimum years of experience).",
-            "text_snippet": "דרוש/ה Simulation Software Developer לארגון ביטחוני מוביל - לוג און | משרות ודרושים בהייטק\nClose Menu\nאיפוס בחירות\nכל התחומים\nAI ופיתוח מודלים\nתפקידים נוספים\nניהול פרויקטים וניתוח מערכות\nפיתוח מערכות AI\nDATA ויישום מערכות\nMachine Learning\nDeep Learning\nמגזר ביטחוני\nCustomer Success\nטכנאות מטוסים ואוויוניקה\nמערכות תקשורת ואלקטרוניקה\nבוגרי חיל האוויר\nבוגרי חיל התקשוב\nבוגרי חיל הים\nשיווק ופיתוח עסקי\nתשתיות, System ו-IT\nתמיכה טכנית\nאינטגרציה ובדיקות מערכת\nניהול פרויקטים וניהול תוכניות\nהנדסה ופיתוח\nאנטנות ומערכות RF\nאבטחת מידע וסייבר\nסייבר\nאפליקטיבי\nתשתיתי\nניהול אבטחת מידע\nאבטחת מידע ותקשורת\nר\"צ אב"
-          },
-          {
-            "company": "Schemathics",
-            "title": "Performance Analyst Experienced performance/ business analyst with 2 years of experience Tel Aviv Full-time â",
-            "url": "https://schemathics.com/careers/performance-analyst",
-            "location": "Tel Aviv",
-            "experience": "2+ years of experience required",
-            "text_snippet": "Performance Analyst - Careers at Schemathics\nBrand partners\nBrand partners â\nMedia\nPerformance Analyst\nTel Aviv\nFull-time\nPosted October 2026\nSchemathics is dedicated to connecting customers with the brands they need by enhancing sales funnels and generating high-quality, conversion-driven leads. Through a data-driven approach and advanced analytical tools, we help internal teams and clients make better, faster decisions.\nWe're looking for a highly analytical and business-oriented Performance Analyst to join our R&D organization and work closely with our Media and Business teams.\nThis role s"
-          },
-          {
-            "company": "Forter",
-            "title": "Decision Analyst",
-            "url": "https://job-boards.greenhouse.io/forter/jobs/8909332002",
-            "location": "Tel Aviv, Israel",
-            "experience": "No minimum years requirement specified; entry/multiple levels accepted.",
-            "text_snippet": "<h3><strong>About the role:</strong></h3>\n<p>As a Decision Analyst at Forter, you will own one of the company’s most critical assets: the accuracy, robustness, and performance of what is widely recognized as the leading e-commerce fraud decisioning system in the industry.</p>\n<p>You will be expected to think creatively and push boundaries, constantly improving how we identify fraud and protect legitimate customers. You will design logical and technical solutions to real, constantly evolving challenges faced by some of the world’s largest online retailers. Your work will operate at the intersec"
-          },
-          {
-            "company": "Irregular",
-            "title": "Research Engineer",
-            "url": "https://jobs.ashbyhq.com/Irregular/7e8a2432-0ed7-4fd7-8bcd-d0d89db663b3",
-            "location": "Tel Aviv, Israel",
-            "experience": "No minimum years requirement specified.",
-            "text_snippet": "About Irregular\nIrregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems. We build next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI security scenarios.\n\nAs AI systems become more powerful, we focus on staying ahead of emerging threats and vulnerabilities, ensuring these transformative technologies can be deployed safely and securely.\n\nAbout the Role\n\nAs a research engineer at Irregular, you'll be at the forefront of building systems to evaluate "
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "VLSI Product Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "VLSI Product Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200695423-0865/vlsi-product-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "Embedded Engineer for the Silicon validation team",
-            "url": "https://jobs.apple.com/en-il/details/200694733-1451/embedded-engineer-for-the-silicon-validation-team?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: minimum of 3 years of"
-          },
-          {
-            "company": "apple",
-            "title": "Embedded Engineer for the Silicon validation team",
-            "url": "https://jobs.apple.com/en-il/details/200694733-0865/embedded-engineer-for-the-silicon-validation-team?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: minimum of 3 years of"
-          },
-          {
-            "company": "apple",
-            "title": "SoC Physical Design Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200692898-0881/soc-physical-design-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "SoC Physical Design Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200692898-6109/soc-physical-design-engineer?team=HRDWR",
-            "location": "Jerusalem",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          }
-        ],
-        "final_approved_count": 2
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Schemathics",
-          "title": "Performance Analyst Experienced performance/ business analyst with 2 years of experience Tel Aviv Full-time â",
-          "url": "https://schemathics.com/careers/performance-analyst",
-          "location": "Tel Aviv",
-          "experience": "2+ years of experience required",
-          "text_snippet": "Performance Analyst - Careers at Schemathics\nBrand partners\nBrand partners â\nMedia\nPerformance Analyst\nTel Aviv\nFull-time\nPosted October 2026\nSchemathics is dedicated to connecting customers with the brands they need by enhancing sales funnels and generating high-quality, conversion-driven leads. Through a data-driven approach and advanced analytical tools, we help internal teams and clients make better, faster decisions.\nWe're looking for a highly analytical and business-oriented Performance Analyst to join our R&D organization and work closely with our Media and Business teams.\nThis role s",
-          "reason": "התפקיד הוא Performance Analyst שאינו נכלל ברשימת תפקידי היעד המותרים (Target Roles).",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        },
-        {
-          "company": "Forter",
-          "title": "Decision Analyst",
-          "url": "https://job-boards.greenhouse.io/forter/jobs/8909332002",
-          "location": "Tel Aviv, Israel",
-          "experience": "No minimum years requirement specified; entry/multiple levels accepted.",
-          "text_snippet": "<h3><strong>About the role:</strong></h3>\n<p>As a Decision Analyst at Forter, you will own one of the company’s most critical assets: the accuracy, robustness, and performance of what is widely recognized as the leading e-commerce fraud decisioning system in the industry.</p>\n<p>You will be expected to think creatively and push boundaries, constantly improving how we identify fraud and protect legitimate customers. You will design logical and technical solutions to real, constantly evolving challenges faced by some of the world’s largest online retailers. Your work will operate at the intersec",
-          "reason": "התפקיד הוא Decision Analyst שאינו תואם את תפקידי היעד המוגדרים בקונפיגורציה.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "מתוך 338 חברות נסרקו בהצלחה 277, אך ישנו שיעור כישלונות משמעותי בסריקת אתרי SPA (כגון Elbit ו-Humanz) וחסימות HTTP 403 ו-429 שמגבילות את היקף איסוף המשרות. בנוסף, מנגנון הסינון פסל 255 משרות בגלל שער המיקום (Location Gate), ובדיקת דגימה מעידה כי חלק מהמשרות שנפסלו הכילו מיקום בישראל או בחו\"ל עקב בעיות פרסום, וכן זוהו חלחולי False Positives בשלב ה-AI עבור משרות אנליסט שאינן תואמות את תפקידי הפיתוח המוגדרים.",
-      "recommendations": [
-        "יש לשפר את מנגנון הרינדור (Playwright/SPA) עבור אתרים כמו Elbit Systems ו-Humanz כדי לצמצם את כמות כישלוני 'No job links found after rendering'.",
-        "מומלץ לעדכן את שער המיקום (Location Gate) ואת הנחיות ה-AI כדי למנוע אישור שגוי של משרות אנליסט (כגון Decision Analyst ו-Performance Analyst) שאינן נכללות ברשימת ה-target_roles.",
-        "יש לבחון את מדיניות הטיפול בשגיאות 403 ו-429 (למשל הוספת השהיות ורוטציה של כתובות IP) כדי לצמצם את 34 הכישלונות שנבעו משגיאות אלו.",
-        "לשפר את זיהוי המיקום בסינון הראשוני כדי למנוע פסילה שגויה של משרות תקפות בישראל ולהפחית את נפח פסילות שער המיקום (255 משרות)."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "משרה ספציפית בתחום פיתוח תוכנה, מתאימה לבוגרים ללא דרישת ניסיון מינימלי מפורשת, ממוקמת בישראל."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "התפקיד הוא Performance Analyst שאינו נכלל ברשימת תפקידי היעד המותרים (Target Roles)."
-        },
-        {
-          "job_index": 3,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "התפקיד הוא Decision Analyst שאינו תואם את תפקידי היעד המוגדרים בקונפיגורציה."
-        },
-        {
-          "job_index": 4,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "משרת מחקר ופיתוח תוכנה (Research Engineer) בתחום האבטחה וה-AI, מתאימה ללא דרישת מינימום ניסיון, תל אביב, ישראל."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-11-27T13:42:09.508307",
       "status": "completed",
@@ -1873,6 +1585,317 @@
           "is_matching_location": true,
           "approved": true,
           "reason": "Meets all criteria: single specific vacancy, matches AI/ML target role, matches 0-2 YOE range (no explicit minimum years required), and is located in Tel Aviv, Israel."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-11-28T14:44:23.359108",
+      "status": "completed",
+      "companies": {
+        "total": 338,
+        "successful_scrapes": 262,
+        "failed_scrapes": 76,
+        "scrape_methods": {
+          "ats_api": 15,
+          "html": 244,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 25,
+          "Network exception: ConnectionError": 5,
+          "SPA": 19,
+          "429": 9,
+          "LinkedIn": 6,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 4,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 500": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 386,
+        "unseen_candidates": 318,
+        "skipped_short_description": 2,
+        "rejected_excessive_min_yoe": 116,
+        "rejected_location_gate": 88,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "AllCloud",
+          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
+        },
+        {
+          "company": "apple",
+          "title": "PHY Firmware Design & Development Engineer",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "PHY Firmware Design & Development Engineer",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "VLSI Product Engineer",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amarel",
+          "url": "https://www.amarel.net/careers1/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Bringup",
+          "url": "https://bringup.io/come-work-with-us/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Commtact",
+          "url": "https://commtact-systems.com/career/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/careers",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 14,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Logica-it",
+            "title": "מוביל/ת תחום DATA BI גוש דן",
+            "url": "https://logica-it.com/jobs/21523/",
+            "location": "Airport City / Gush Dan",
+            "experience": "Leader role in Data/BI without a strict minimum years requirement specified in snippet",
+            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמוביל/ת תחום DATA\nמספר משרה:\n21523\nגוש דן השפלה\nמוביל/ת תחום DATA\nמיקום: איירפורט סיטי |  מודל היבידי: יומיים מהבית\nתיאור התפקיד:\n– הובלת תחום ה-Enterprise Data בארגון, תוך חיבור בין צרכים עסקיים לפתרונות Data ו-BI.\n– הובלת פרויקטי Data ו-BI מורכבים מקצה לקצה.\n– תכנון והובלת פתרונות מידע ארגוניים המבוססים על SAP BW ו-Data Lake.\n– הובלת אינטגרציה, טיוב והרמוניזציה של נתונים ממערכות ארגוניות שונות.\n– עבודה שוטפת מול הנהלה בכירה, יחידות עסקיות, צוותי IT, צוותי פיתוח וספקים.\n– הובלת צוותים מקצועיים וק"
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת COBOL Mainframe (MF) תוכנה גוש דן",
+            "url": "https://logica-it.com/jobs/21187/",
+            "location": "Rishon LeZion / Gush Dan",
+            "experience": "At least 2 years of COBOL experience",
+            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמפתח/ת COBOL Mainframe (MF)\nמספר משרה:\n21187\nגוש דן השפלה\nדרוש/ה מפתח/ת\nCOBOL Mainframe (MF)\nראשון לציון | יום עבודה מהבית\nלארגון פיננסי מוביל דרוש/ה מפתח/ת\nCOBOL MF\nלהשתלבות בצוות פיתוח האחראי על מערכות ליבה בתחום נתוני לקוחות וחשבונות\nהתפקיד כולל פיתוח ותחזוקת מערכות בסביבת\nMainframe\n, אחריות על תהליכים עסקיים ושילוב כלי\nבתהליכי הפיתוח\nתיאור התפקיד\nפיתוח ותחזוקת מערכות ליבה בתחום פרטי לקוח וחשבונות בסביבת\nCOBOL Mainframe\nניתוח אפיונים פונקציונליים, כתיבת אפיונים טכניים ותכנון בדיקות יחידה\nאיתור "
+          },
+          {
+            "company": "upwind",
+            "title": "Cloud Security Researcher Tel Aviv  ·  Full-time",
+            "url": "https://www.upwind.io/careers/co/tel-aviv/14.078/cloud-security-researcher/all",
+            "location": "Tel Aviv",
+            "experience": "Not specified, but suitable for junior/entry level research role without a senior title requirement",
+            "text_snippet": "Upwind is a next-generation cloud security platform that uses runtime context to identify and prioritize the risks that actually matter. Our eBPF-powered sensors and agentless posture discovery give us a unique view of cloud environments- from the first commit to the running workloadWe're looking for a Cloud Security Researcher to join the platform research team. This is a chance to shape the platform end to end- expand what it sees, define how it thinks about risk, and build the AI systems that act on what it findsWhat You'll DoIntegrate new systems and domains- from cloud to shift-left tooli"
+          },
+          {
+            "company": "upwind",
+            "title": "Threat Security Researcher Tel Aviv  ·  Full-time",
+            "url": "https://www.upwind.io/careers/co/tel-aviv/C6.E69/threat-security-researcher/all",
+            "location": "Tel Aviv",
+            "experience": "Not specified, non-senior title",
+            "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "apple",
+            "title": "VLSI Product Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "apple",
+            "title": "VLSI Product Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200695423-0865/vlsi-product-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          }
+        ],
+        "final_approved_count": 3
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Logica-it",
+          "title": "מוביל/ת תחום DATA BI גוש דן",
+          "url": "https://logica-it.com/jobs/21523/",
+          "location": "Airport City / Gush Dan",
+          "experience": "Leader role in Data/BI without a strict minimum years requirement specified in snippet",
+          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמוביל/ת תחום DATA\nמספר משרה:\n21523\nגוש דן השפלה\nמוביל/ת תחום DATA\nמיקום: איירפורט סיטי |  מודל היבידי: יומיים מהבית\nתיאור התפקיד:\n– הובלת תחום ה-Enterprise Data בארגון, תוך חיבור בין צרכים עסקיים לפתרונות Data ו-BI.\n– הובלת פרויקטי Data ו-BI מורכבים מקצה לקצה.\n– תכנון והובלת פתרונות מידע ארגוניים המבוססים על SAP BW ו-Data Lake.\n– הובלת אינטגרציה, טיוב והרמוניזציה של נתונים ממערכות ארגוניות שונות.\n– עבודה שוטפת מול הנהלה בכירה, יחידות עסקיות, צוותי IT, צוותי פיתוח וספקים.\n– הובלת צוותים מקצועיים וק",
+          "reason": "Title contains 'מוביל/ת תחום' (Leader/Head), which violates the seniority restriction for max_yoe <= 2.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה סובלת מאחוז כישלונות גבוה יחסית בסקריפטים (76 כישלונות מתוך 338 חברות), כאשר שגיאות 403 (25) ובעיות SPA (19) הן הגורמים המרכזיים לאובדן משרות פוטנציאליות. בנוסף, מסנני ניסיון קשיחים (116 דחיות) ומיקום (88 דחיות) מסננים נפח משמעותית אך חלקם עקב חוסר מידע מדויק בדסקריפשן.",
+      "recommendations": [
+        "יש לשפר את התמיכה באתרים המבוססים על Single Page Application (SPA) כדי למנוע את תקלת 'No job links found' שנצפתה בחברות כמו אלביט ואחרות.",
+        "מומלץ להוסיף מנגנון מרווח השהייה (Rate Limiting / Backoff) לטיפול בשגיאות HTTP 403 ו-429 כדי לצמצם את 34 הכשלונות הקשורים לחסימות או עומס.",
+        "יש לעדכן את אלגוריתם הסינון כך שיזהה כותרות בעלות ניחוח ניהולי או בכיר (כגון 'מוביל/ת תחום') גם כאשר לא מצוין מספר שנות ניסיון מפורש, בהתאם למגבלת ה-max_yoe."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Title contains 'מוביל/ת תחום' (Leader/Head), which violates the seniority restriction for max_yoe <= 2."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Matches target role (Backend/Software), 2 years of experience matches max_yoe=2, located in Israel (Gush Dan)."
+        },
+        {
+          "job_index": 3,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Security Research falls under AI/ML or Algorithms scope, non-senior title, located in Tel Aviv, Israel, no minimum YOE specified."
+        },
+        {
+          "job_index": 4,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Threat Security Researcher is a non-senior technical role, located in Tel Aviv, Israel, no minimum YOE specified."
         }
       ],
       "audit_status": "completed"
