@@ -1,14 +1,14 @@
 {
   "last_run": {
-    "timestamp": "2026-11-29T18:21:10.722490+00:00",
+    "timestamp": "2026-11-30T00:23:22.798104+00:00",
     "status": "completed",
     "companies": {
       "total": 338,
-      "successful_scrapes": 274,
-      "failed_scrapes": 64,
+      "successful_scrapes": 277,
+      "failed_scrapes": 61,
       "scrape_methods": {
         "ats_api": 15,
-        "html": 257,
+        "html": 260,
         "playwright": 2,
         "unknown": 0
       },
@@ -16,11 +16,11 @@
         "403": 25,
         "Network exception: ConnectionError": 5,
         "LinkedIn": 6,
-        "429": 12,
+        "429": 11,
         "Network exception: SSLError": 2,
         "SPA": 5,
         "HTTP error 247": 1,
-        "Timeout": 4,
+        "Timeout": 2,
         "HTTP error 400": 1,
         "HTTP error 520": 1,
         "HTTP error 491": 1,
@@ -29,8 +29,8 @@
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 387,
-      "unseen_candidates": 314,
+      "candidate_links_found": 386,
+      "unseen_candidates": 312,
       "skipped_short_description": 0,
       "rejected_excessive_min_yoe": 133,
       "rejected_location_gate": 85,
@@ -133,20 +133,12 @@
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "apple",
-          "title": "Junior Design Verification Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200696958-1451/junior-design-verification-engineer?team=HRDWR",
-          "location": "Haifa",
-          "experience": "Junior role requiring B.Sc.",
-          "text_snippet": "Junior Design Verification Engineer - Jobs at Apple\nBack to search results\nJunior Design Verification Engineer\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nNov 29, 2026\nRole Number:\n200696958-1451\nIn this visible role, you will be responsible for defining DV methodologies, test-bench infrastructure, and for project execution for the next generation Apple high-speed interfaces to enable groundbreaking I/O connectivity solutions for Apple product lines.\nYou will have regular interaction w"
-        },
-        {
-          "company": "apple",
-          "title": "Junior Design Verification Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200696958-0865/junior-design-verification-engineer?team=HRDWR",
-          "location": "Herzliya",
-          "experience": "Junior role requiring B.Sc.",
-          "text_snippet": "Junior Design Verification Engineer - Jobs at Apple\nBack to search results\nJunior Design Verification Engineer\nHerzliya, Tel Aviv District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nNov 29, 2026\nRole Number:\n200696958-0865\nIn this visible role, you will be responsible for defining DV methodologies, test-bench infrastructure, and for project execution for the next generation Apple high-speed interfaces to enable groundbreaking I/O connectivity solutions for Apple product lines.\nYou will have regular interac"
+          "company": "Logica-it",
+          "title": "מפתח/ת CRM SIEBEL תוכנה גוש דן",
+          "url": "https://logica-it.com/jobs/19870/",
+          "location": "רמת גן",
+          "experience": "B.Sc. in Computer Science or similar; no minimum years of experience stated.",
+          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמפתח/ת CRM SIEBEL\nמספר משרה:\n19870\nגוש דן\n?Ready to Power Up Your Career\nמפתח/ת CRM\nמיקום: רמת גן | באתר | משרה מלאה\nניסיון נרחב בפיתוח ב\n– Siebel Tools\nכולל עיצוב ויישום של אובייקטים עסקיים, תצוגות, אפלטים ותהליכי עבודה\nמומחיות בשפות תכנות רלוונטיות כגון\nSiebel eScript, Siebel VB, SQL\nניסיון עשיר באינטגרציה של\nSiebel\nעם מערכות חיצוניות באמצעות\nEAI, Web Services\nREST APIs\nבקיאות בניהול ביצועים ואופטימיזציה של מערכות\nSiebel,\nכולל כוונון שאילתות ואינדקסים\nידע מעמיק בארכיטקטורת\nSiebel\nויכולת לתכנן פת"
         }
       ],
       "rejected_sample": [
@@ -231,15 +223,25 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
         }
       ],
-      "final_approved_count": 2
+      "final_approved_count": 0
     },
-    "demoted_false_positives": [],
-    "conclusions": "ריצת הזחילה מציגה צווארי בקבוק משמעותיים: כשלים בטעינת עמודי SPA (כגון Elbit ו-Humanz) מנעו גילוי משרות, וכן שיעור גבוה של שגיאות 403 (25 מקרים) ו-429 (12 מקרים) הגביל את יכולת הסריקה של החברות. בנוסף, סינון מוקדם לפי ניסיון (133 משרות) ומיקום (85 משרות) צמצם משמעותית את כמות המשרות שהגיעו לשלב האישור הסופי (רק 2 משרות מאושרות).",
+    "demoted_false_positives": [
+      {
+        "company": "Logica-it",
+        "title": "מפתח/ת CRM SIEBEL תוכנה גוש דן",
+        "url": "https://logica-it.com/jobs/19870/",
+        "location": "רמת גן",
+        "experience": "B.Sc. in Computer Science or similar; no minimum years of experience stated.",
+        "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמפתח/ת CRM SIEBEL\nמספר משרה:\n19870\nגוש דן\n?Ready to Power Up Your Career\nמפתח/ת CRM\nמיקום: רמת גן | באתר | משרה מלאה\nניסיון נרחב בפיתוח ב\n– Siebel Tools\nכולל עיצוב ויישום של אובייקטים עסקיים, תצוגות, אפלטים ותהליכי עבודה\nמומחיות בשפות תכנות רלוונטיות כגון\nSiebel eScript, Siebel VB, SQL\nניסיון עשיר באינטגרציה של\nSiebel\nעם מערכות חיצוניות באמצעות\nEAI, Web Services\nREST APIs\nבקיאות בניהול ביצועים ואופטימיזציה של מערכות\nSiebel,\nכולל כוונון שאילתות ואינדקסים\nידע מעמיק בארכיטקטורת\nSiebel\nויכולת לתכנן פת",
+        "reason": "המודשרת דורשת 'ניסיון נרחב בפיתוח' ו'ניסיון עשיר באינטגרציה', מה שסותר הגדרת משרת ג'וניור (0-2 שנות ניסיון) על אף שלא צוין מספר שנים מדויק.",
+        "failed_checks": []
+      }
+    ],
+    "conclusions": "ריצת הזחילה סבלה מכישלונות גלישה משמעותיים (כ-61 כישלונות, מתוכם 25 שגיאות 403 ו-11 שגיאות 429), וכן מבעיות עיבוד באתרים מבוססי SPA (כגון Elbit ו-Humanz) שמנעו איסוף משרות. בנוסף, חסימות מיקום ודרישות ניסיון קשיחות (כגון 133 פסילות על YOE ו-85 על מיקום) צמצמו מאוד את משפך המשרות, כך שרק משרה אחת אושרה בסוף התהליך.",
     "recommendations": [
-      "יש לשפר את התמיכה באתרים מבוססי SPA (כפי שנצפה בדגימות הכשל של Elbit Systems ו-Humanz) על ידי שילוב מנגנון Playwright אוטומטי במקום כישלונות רינדור.",
-      "יש לטפל בשגיאות 403 ו-429 (שגרמו ל-37 כשלים בסך הכל) על ידי הוספת השהיות (rate limiting) ורוטציה של כתובות IP או User-Agents.",
-      "מומלץ לבחון מחדש את רף המיקום (location gate) כדי לוודא שמשרות רב-אזוריות או משרות רימוט המותאמות לישראל אינן נדחות בשוגג.",
-      "כדאי להרחיב את טווח הגדרות התפקיד או לבדוק את אלגוריתם סינון שנות הניסיון, שכן מספר רב של משרות (133) נדחו בשל דרישת מינימום שנות ניסיון."
+      "יש לשפר את מנגנון הטיפול בשגיאות HTTP 403 ו-429 (למשל על ידי הוספת השהיות מתאימות וסיבוב פרוקסי) כדי להקטין את 36 השגיאות שזוהו.",
+      "יש לשדרג את תומך ה-SPA (למשל שימוש ב-Playwright עם המתנה מפורשת לטעינת אלמנטים) עבור אתרים כמו Elbit Systems ו-Humanz שבהם לא נמצאו קישורי משרות.",
+      "מומלץ לעדכן את פילטר הניסיון כך שלא יפסול אוטומטית משרות ללא מספר שנות ניסיון מפורש, אלא ינתח דרישות איכותיות כמו 'ניסיון נרחב' באופן מדויק יותר ביחס להגדרת המשרה (0-2 YOE)."
     ],
     "second_judge": [
       {
@@ -248,299 +250,13 @@
         "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": true,
-        "reason": "Junior role matching target roles, 0-2 YOE range, and verified location in Israel (Haifa)."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Junior role matching target roles, 0-2 YOE range, and verified location in Israel (Herzliya)."
+        "approved": false,
+        "reason": "המודשרת דורשת 'ניסיון נרחב בפיתוח' ו'ניסיון עשיר באינטגרציה', מה שסותר הגדרת משרת ג'וניור (0-2 שנות ניסיון) על אף שלא צוין מספר שנים מדויק."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-11-28T16:21:47.089685",
-      "status": "completed",
-      "companies": {
-        "total": 338,
-        "successful_scrapes": 273,
-        "failed_scrapes": 65,
-        "scrape_methods": {
-          "ats_api": 15,
-          "html": 256,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 26,
-          "Network exception: ConnectionError": 5,
-          "429": 10,
-          "LinkedIn": 6,
-          "Network exception: SSLError": 2,
-          "SPA": 5,
-          "HTTP error 247": 1,
-          "Timeout": 5,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 500": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 386,
-        "unseen_candidates": 314,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 129,
-        "rejected_location_gate": 88,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "AllCloud",
-          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "VLSI Product Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Humanz",
-          "url": "https://www.humanz.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 13,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Logica-it",
-            "title": "מפתח/ת COBOL / Open Systems תוכנה השפלה",
-            "url": "https://logica-it.com/jobs/21185/",
-            "location": "ראשון לציון / השפלה",
-            "experience": "2 years experience required (COBOL Developer)",
-            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמפתח/ת COBOL / Open Systems\nמספר משרה:\n21185\nהשפלה\nדרוש/ה מפתח/ת\nCOBOL / Open Systems\nראשון לציון | יום עבודה מהבית\nלארגון פיננסי מוביל דרוש/ה מפתח/ת\nCOBOL\nלהשתלבות בצוות פיתוח מקצועי, האחראי על מערכות ליבה בתחומי הרגולציה והדיווחים הפיננסיים\nהתפקיד משלב פיתוח, תחזוקה וניהול מערכות בסביבה טכנולוגית מורכבת, לצד עבודה עם מגוון טכנולוגיות ואפשרות להתפתח גם לעולמות ה-\n.NET\nתיאור התפקיד\nפיתוח ותחזוקת מערכות מבוססות\nCOBOL\nעבודה עם בסיסי נתונים ושאילתות\nפיתוח וניהול מערכות בתחומי הרגולציה והדיווחים לבנק "
-          },
-          {
-            "company": "Irregular",
-            "title": "Technical Policy Researcher",
-            "url": "https://jobs.ashbyhq.com/Irregular/69966779-e3e7-4ffa-a691-329b86dbf53d",
-            "location": "Tel Aviv, Israel",
-            "experience": "Unspecified years requirement for technical policy/research role",
-            "text_snippet": "About Irregular\nIrregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems. We build next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI security scenarios.\n\nAs AI systems become more powerful, we focus on staying ahead of emerging threats and vulnerabilities, ensuring these transformative technologies can be deployed safely and securely.\n\n\nAbout the Role\nAs a Technical Policy researcher at Irregular, you'll tackle some of the biggest and most comple"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "VLSI Product Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "VLSI Product Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200695423-0865/vlsi-product-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          }
-        ],
-        "final_approved_count": 1
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Irregular",
-          "title": "Technical Policy Researcher",
-          "url": "https://jobs.ashbyhq.com/Irregular/69966779-e3e7-4ffa-a691-329b86dbf53d",
-          "location": "Tel Aviv, Israel",
-          "experience": "Unspecified years requirement for technical policy/research role",
-          "text_snippet": "About Irregular\nIrregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems. We build next-generation defenses through high-fidelity research platforms that simulate and monitor real-world AI security scenarios.\n\nAs AI systems become more powerful, we focus on staying ahead of emerging threats and vulnerabilities, ensuring these transformative technologies can be deployed safely and securely.\n\n\nAbout the Role\nAs a Technical Policy researcher at Irregular, you'll tackle some of the biggest and most comple",
-          "reason": "Role is 'Technical Policy Researcher', which is a research/policy role rather than one of the configured technical target roles (Software Development, Backend, etc.).",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "ריצת הזחילה סבלה ממדד הצלחה נמוך יחסית בסריקת אתרים (65 כשילונות מתוך 338, כולל 26 שגיאות 403 ו-10 שגיאות 429), וכן מבעיות עיבוד ב-SPAs (כגון Elbit ו-Humanz). בנוסף, סינון משרות לפי שנות ניסיון ומיקום גרם לדחייה של משרות רבות (129 ו-88 בהתאמה), אך מנוע ה-AI אישר בטעות משרה שאינה עונה על רשימת תפקידי היעד המוגדרים.",
-      "recommendations": [
-        "יש לשפר את מנגנון הטיפול בשגיאות 403 ו-429 (Rate Limiting / Blocking) על ידי הוספת השהיות (Throttling) וסיבוב כתובת IP (Proxy Rotation) כדי להקטין את כמות הכשלונות שעמדה על 65 חברות.",
-        "יש לשדרג את יכולות עיבוד ה-SPAs (כגון בודק הקישורים של Elbit Systems ו-Humanz שחזרו ללא תוצאות) באמצעות הפעלת מנוע Playwright מלא במקום HTML פשוט עבור אתרים אלו.",
-        "יש לעדכן את הנחיות ה-AI (Prompt) כך שתהליך הסינון יקפיד בצורה נוקשה יותר על התאמה לתפקידי היעד המוגדרים, כפי שזוהה במשרת 'Technical Policy Researcher' שאושרה בטעות למרות שאינה פיתוח תוכנה."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Meets all criteria: specific COBOL developer vacancy in Israel (Rishon LeZion), requires 2 years of experience which fits the 0-2 range, and falls under Software Development."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Role is 'Technical Policy Researcher', which is a research/policy role rather than one of the configured technical target roles (Software Development, Backend, etc.)."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-11-28T23:49:05.820399+00:00",
       "status": "completed",
@@ -1550,6 +1266,263 @@
           "is_matching_location": true,
           "approved": true,
           "reason": "Junior role matching target roles, 0-2 YOE range, and verified location in Israel (Herzliya)."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-11-30T00:23:22.798104+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 338,
+        "successful_scrapes": 277,
+        "failed_scrapes": 61,
+        "scrape_methods": {
+          "ats_api": 15,
+          "html": 260,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 25,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "SPA": 5,
+          "HTTP error 247": 1,
+          "Timeout": 2,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 386,
+        "unseen_candidates": 312,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 133,
+        "rejected_location_gate": 85,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "AllCloud",
+          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
+        },
+        {
+          "company": "apple",
+          "title": "PHY Firmware Design & Development Engineer",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "PHY Firmware Design & Development Engineer",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "VLSI Product Engineer",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Humanz",
+          "url": "https://www.humanz.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 12,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת CRM SIEBEL תוכנה גוש דן",
+            "url": "https://logica-it.com/jobs/19870/",
+            "location": "רמת גן",
+            "experience": "B.Sc. in Computer Science or similar; no minimum years of experience stated.",
+            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמפתח/ת CRM SIEBEL\nמספר משרה:\n19870\nגוש דן\n?Ready to Power Up Your Career\nמפתח/ת CRM\nמיקום: רמת גן | באתר | משרה מלאה\nניסיון נרחב בפיתוח ב\n– Siebel Tools\nכולל עיצוב ויישום של אובייקטים עסקיים, תצוגות, אפלטים ותהליכי עבודה\nמומחיות בשפות תכנות רלוונטיות כגון\nSiebel eScript, Siebel VB, SQL\nניסיון עשיר באינטגרציה של\nSiebel\nעם מערכות חיצוניות באמצעות\nEAI, Web Services\nREST APIs\nבקיאות בניהול ביצועים ואופטימיזציה של מערכות\nSiebel,\nכולל כוונון שאילתות ואינדקסים\nידע מעמיק בארכיטקטורת\nSiebel\nויכולת לתכנן פת"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "apple",
+            "title": "VLSI Product Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "apple",
+            "title": "VLSI Product Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200695423-0865/vlsi-product-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Logica-it",
+          "title": "מפתח/ת CRM SIEBEL תוכנה גוש דן",
+          "url": "https://logica-it.com/jobs/19870/",
+          "location": "רמת גן",
+          "experience": "B.Sc. in Computer Science or similar; no minimum years of experience stated.",
+          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמפתח/ת CRM SIEBEL\nמספר משרה:\n19870\nגוש דן\n?Ready to Power Up Your Career\nמפתח/ת CRM\nמיקום: רמת גן | באתר | משרה מלאה\nניסיון נרחב בפיתוח ב\n– Siebel Tools\nכולל עיצוב ויישום של אובייקטים עסקיים, תצוגות, אפלטים ותהליכי עבודה\nמומחיות בשפות תכנות רלוונטיות כגון\nSiebel eScript, Siebel VB, SQL\nניסיון עשיר באינטגרציה של\nSiebel\nעם מערכות חיצוניות באמצעות\nEAI, Web Services\nREST APIs\nבקיאות בניהול ביצועים ואופטימיזציה של מערכות\nSiebel,\nכולל כוונון שאילתות ואינדקסים\nידע מעמיק בארכיטקטורת\nSiebel\nויכולת לתכנן פת",
+          "reason": "המודשרת דורשת 'ניסיון נרחב בפיתוח' ו'ניסיון עשיר באינטגרציה', מה שסותר הגדרת משרת ג'וניור (0-2 שנות ניסיון) על אף שלא צוין מספר שנים מדויק.",
+          "failed_checks": []
+        }
+      ],
+      "conclusions": "ריצת הזחילה סבלה מכישלונות גלישה משמעותיים (כ-61 כישלונות, מתוכם 25 שגיאות 403 ו-11 שגיאות 429), וכן מבעיות עיבוד באתרים מבוססי SPA (כגון Elbit ו-Humanz) שמנעו איסוף משרות. בנוסף, חסימות מיקום ודרישות ניסיון קשיחות (כגון 133 פסילות על YOE ו-85 על מיקום) צמצמו מאוד את משפך המשרות, כך שרק משרה אחת אושרה בסוף התהליך.",
+      "recommendations": [
+        "יש לשפר את מנגנון הטיפול בשגיאות HTTP 403 ו-429 (למשל על ידי הוספת השהיות מתאימות וסיבוב פרוקסי) כדי להקטין את 36 השגיאות שזוהו.",
+        "יש לשדרג את תומך ה-SPA (למשל שימוש ב-Playwright עם המתנה מפורשת לטעינת אלמנטים) עבור אתרים כמו Elbit Systems ו-Humanz שבהם לא נמצאו קישורי משרות.",
+        "מומלץ לעדכן את פילטר הניסיון כך שלא יפסול אוטומטית משרות ללא מספר שנות ניסיון מפורש, אלא ינתח דרישות איכותיות כמו 'ניסיון נרחב' באופן מדויק יותר ביחס להגדרת המשרה (0-2 YOE)."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "המודשרת דורשת 'ניסיון נרחב בפיתוח' ו'ניסיון עשיר באינטגרציה', מה שסותר הגדרת משרת ג'וניור (0-2 שנות ניסיון) על אף שלא צוין מספר שנים מדויק."
         }
       ],
       "audit_status": "completed"
