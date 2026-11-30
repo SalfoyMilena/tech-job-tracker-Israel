@@ -1,19 +1,16 @@
 {
-  "min_yoe": 0,
-  "max_yoe": 2,
+  "min_yoe": 3,
+  "max_yoe": 15,
   "location": "Israel",
-  "include_student_and_graduate": true,
+  "include_student_and_graduate": false,
   "target_roles": [
-    "Software Development",
-    "Backend",
-    "Frontend",
-    "Fullstack",
-    "Mobile",
-    "AI/ML",
-    "Data Science",
-    "Algorithms",
-    "MLOps",
-    "Software Automation"
+    "Software Team Lead",
+    "Frontend Team Lead",
+    "Fullstack Team Lead",
+    "Backend Team Lead",
+    "Tech Lead",
+    "R&D Team Leader",
+    "Engineering Manager"
   ],
   "excluded_roles": [
     "Manual QA",
@@ -24,6 +21,8 @@
     "Sales",
     "Marketing",
     "HR",
-    "Finance"
+    "Finance",
+    "Product Manager",
+    "Project Manager"
   ]
 }

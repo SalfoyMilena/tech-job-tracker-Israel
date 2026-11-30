@@ -459,6 +459,8 @@ def build_candidate_title_regex(cfg):
 
     if int(cfg.get("max_yoe", 2)) <= 2:
         base_keywords.extend([r"junior", r"entry[\s\-_]*level"])
+    else:
+        base_keywords.extend([r"ראש צוות", r"ראשת צוות", r"מנהל פיתוח", r"מנהלת פיתוח"])
 
     for role in cfg.get("target_roles", []):
         tokens = re.findall(r"[a-zA-Z0-9\+\-#]+", str(role).lower())
