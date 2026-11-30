@@ -1,12 +1,15 @@
 {
   "min_yoe": 3,
-  "max_yoe": 15,
+  "max_yoe": 7,
   "location": "Israel",
   "include_student_and_graduate": false,
   "target_roles": [
     "Software Team Lead",
+    "Full Stack Team Lead",
+    ".NET Team Lead",
+    "C# Team Lead",
+    "Angular Team Lead",
     "Frontend Team Lead",
-    "Fullstack Team Lead",
     "Backend Team Lead",
     "Tech Lead",
     "R&D Team Leader",
@@ -23,6 +26,15 @@
     "HR",
     "Finance",
     "Product Manager",
-    "Project Manager"
+    "Project Manager",
+    "MLOps",
+    "Data Engineering",
+    "Data Science",
+    "IT",
+    "Security Engineering",
+    "Hardware Verification",
+    "Director",
+    "Head of Engineering",
+    "Group Lead"
   ]
 }
