@@ -358,5 +358,65 @@
     "url": "https://job-boards.greenhouse.io/bluevineisrael/jobs/8043879003",
     "experience": "7+ years of Python development and team management experience",
     "discovered_at": "2026-11-30T11:31:43.798008+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "BSP Engineer READ MORE",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.comm-it.com/jobs/bsp-engineer",
+    "experience": "Senior level expected, role is Tech Lead",
+    "discovered_at": "2026-12-01T04:53:34.422753+00:00"
+  },
+  {
+    "company": "Extreme",
+    "title": "Data משרה פתוחה ראש צוות DATA OPS תל אביב Data לפרטים ←",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב, Israel",
+    "url": "https://www.extreme.co.il/jobs/ראש-צוות-data-ops-23158",
+    "experience": "3+ years of experience required (fits 3-7 YOE range)",
+    "discovered_at": "2026-12-01T04:55:10.040795+00:00"
+  },
+  {
+    "company": "nice",
+    "title": "Telephony Network Engineer, Tech Lead Israel - Raanana",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Raanana",
+    "url": "https://boards.eu.greenhouse.io/nice/jobs/5034959101?gh_jid=5034959101",
+    "experience": "4+ years of experience",
+    "discovered_at": "2026-12-01T04:56:38.861757+00:00"
+  },
+  {
+    "company": "nice",
+    "title": "Unified Communication Engineer, Tech Lead Israel - Raanana",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Raanana",
+    "url": "https://boards.eu.greenhouse.io/nice/jobs/5034750101?gh_jid=5034750101",
+    "experience": "4+ years of experience",
+    "discovered_at": "2026-12-01T04:56:38.861783+00:00"
+  },
+  {
+    "company": "PlainID",
+    "title": "Backend Tech Lead – Core Infrastructure & Integrations",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.plainid.com/careers/backend-tech-lead-core-infrastructure-integrations.5F.47D",
+    "experience": "Not specified in snippet, but role is a standard Tech Lead position matching criteria",
+    "discovered_at": "2026-12-01T04:58:00.077509+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Backend Team Lead, Infrastructure Tel Aviv  ·  Full-time  ·  Senior",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/co/tel-aviv/4F.071/backend-team-lead-infrastructure/all",
+    "experience": "Hands-on technical leadership role building and leading a new infrastructure team, matches non-senior-heavy/unspecified experience range typical for hands-on team leads.",
+    "discovered_at": "2026-12-01T04:58:51.487969+00:00"
   }
 ]
