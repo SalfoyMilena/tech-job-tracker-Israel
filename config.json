@@ -35,6 +35,11 @@
     "Hardware Verification",
     "Director",
     "Head of Engineering",
-    "Group Lead"
-  ]
+    "Group Lead",
+    "Mobile (iOS/Android)",
+    "Embedded / BSP",
+    "Network / Telephony Engineering",
+    "Game Design / Game Economy"
+  ],
+  "require_leadership_title": true
 }

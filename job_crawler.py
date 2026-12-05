@@ -66,6 +66,7 @@ DEFAULT_CONFIG = {
     "max_yoe": 2,
     "location": "Israel",
     "include_student_and_graduate": True,
+    "require_leadership_title": False,
     "target_roles": [
         "Software Development",
         "Backend",
@@ -460,7 +461,7 @@ def build_candidate_title_regex(cfg):
     if int(cfg.get("max_yoe", 2)) <= 2:
         base_keywords.extend([r"junior", r"entry[\s\-_]*level"])
     else:
-        base_keywords.extend([r"ראש צוות", r"ראשת צוות", r"מנהל פיתוח", r"מנהלת פיתוח"])
+        base_keywords.extend([r"ראש(?:/?ת)?\s+צוות", r"מנהל(?:/?ת)?\s+פיתוח", r"מוביל(?:/?ה|ת)?\s+טכנולוגי"])
 
     for role in cfg.get("target_roles", []):
         tokens = re.findall(r"[a-zA-Z0-9\+\-#]+", str(role).lower())
@@ -498,6 +499,13 @@ NON_ENGINEERING_POLICY_TITLE_REGEX = re.compile(
 
 SENIORITY_TITLE_REGEX = re.compile(
     r"\b(mid(?:[\s-]+level)?|senior|sr|lead|leader|principal|staff|architect|manager|director|vp|chief)\b|head\s+of|ראש צוות",
+    re.IGNORECASE,
+)
+
+
+# Used when config "require_leadership_title" is true: only team-lead / manager titles pass.
+LEADERSHIP_TITLE_REGEX = re.compile(
+    r"\b(lead|leader|manager)\b|ראש(?:/?ת)?\s+צוות|מנהל(?:/?ת)?\s+פיתוח|מוביל(?:/?ה|ת)?\s+טכנולוגי",
     re.IGNORECASE,
 )
 
@@ -753,6 +761,8 @@ def is_title_candidate(title, url=""):
     if NON_ENGINEERING_POLICY_TITLE_REGEX.search(t):
         return False
     if is_excluded_role_title(t) or is_seniority_title(t):
+        return False
+    if USER_CONFIG.get("require_leadership_title") and not LEADERSHIP_TITLE_REGEX.search(t):
         return False
     if not (
         CANDIDATE_TITLE_REGEX.search(t)
