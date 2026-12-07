@@ -1,53 +1,53 @@
 {
   "last_run": {
-    "timestamp": "2026-12-06T15:47:23.345373+00:00",
+    "timestamp": "2026-12-07T00:21:28.561975+00:00",
     "status": "completed",
     "companies": {
       "total": 338,
-      "successful_scrapes": 274,
-      "failed_scrapes": 64,
+      "successful_scrapes": 275,
+      "failed_scrapes": 63,
       "scrape_methods": {
         "ats_api": 15,
-        "html": 258,
+        "html": 259,
         "playwright": 1,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 23,
+        "403": 24,
         "Network exception: ConnectionError": 5,
-        "SPA": 9,
         "LinkedIn": 6,
-        "429": 9,
+        "429": 11,
         "Network exception: SSLError": 2,
+        "SPA": 7,
         "HTTP error 247": 1,
+        "Timeout": 3,
         "HTTP error 400": 1,
-        "Timeout": 4,
-        "HTTP error 202": 2,
-        "HTTP error 500": 1,
-        "HTTP error 491": 1
+        "HTTP error 520": 1,
+        "HTTP error 491": 1,
+        "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 217,
-      "unseen_candidates": 161,
+      "candidate_links_found": 208,
+      "unseen_candidates": 166,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 15,
+      "rejected_excessive_min_yoe": 16,
       "rejected_location_gate": 50,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
       {
-        "company": "apollo",
-        "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-        "page_location": "United States",
-        "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
-      },
-      {
         "company": "AllCloud",
         "title": "CloudOps Technical Lead Other  ·  Full-time",
         "page_location": "Romania",
         "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
+      },
+      {
+        "company": "apollo",
+        "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+        "page_location": "United States",
+        "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
       },
       {
         "company": "Buildots",
@@ -62,13 +62,25 @@
         "url": "https://buildots.com/careers/58.579-F0.60F/"
       },
       {
-        "company": "Check Point",
-        "title": "Area Manager, U.S. Healthcare East",
-        "page_location": "Philadelphia PA, United States",
-        "url": "https://careers.checkpoint.com/jobs/2118454/area-manager-u-s-healthcare-east"
+        "company": "Daylight",
+        "title": "Regional Channel Manager - Central",
+        "page_location": "United States - Remote",
+        "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009"
       }
     ],
     "yoe_rejected_sample": [
+      {
+        "company": "Dialog",
+        "title": "AUTOMATION TEAM LEADER",
+        "matched_phrase": "10+ שנים",
+        "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader"
+      },
+      {
+        "company": "Dialog",
+        "title": "ראש צוות מכונות",
+        "matched_phrase": "לפחות 10 שנות ניסיון",
+        "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer"
+      },
       {
         "company": "hiBob",
         "title": "Finops Lead Permanent | Israel",
@@ -86,34 +98,12 @@
         "title": "ESG Global Reporting and Performance Manager",
         "matched_phrase": "8+ years of experience",
         "url": "https://careers.icl-group.com/job/Tel-Aviv-ESG-Global-Reporting-and-Performance-Manager/1371028057/"
-      },
-      {
-        "company": "nice",
-        "title": "Senior Product Manager Israel - Raanana",
-        "matched_phrase": "8+ years of experience",
-        "url": "https://boards.eu.greenhouse.io/nice/jobs/5043955101?gh_jid=5043955101"
-      },
-      {
-        "company": "Pagaya",
-        "title": "Lead Data Scientist PL & PoS Credit IL, Tel Aviv",
-        "matched_phrase": "8+ years of experience",
-        "url": "https://job-boards.greenhouse.io/pagayais/jobs/7720946003"
       }
     ],
     "spa_failures_sample": [
       {
-        "company": "Cato Networks",
-        "url": "https://www.catonetworks.com/careers/",
-        "reason": "No job links found after rendering"
-      },
-      {
         "company": "Elbit Systems Ltd",
         "url": "https://elbitsystemscareer.com/jobs/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Cadence Israel",
-        "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
         "reason": "No job links found after rendering"
       },
       {
@@ -122,25 +112,27 @@
         "reason": "No job links found after rendering"
       },
       {
+        "company": "IBM",
+        "url": "https://www.ibm.com/careers/search?q=israel",
+        "reason": "No job links found after rendering"
+      },
+      {
         "company": "Humanz",
         "url": "https://www.humanz.com/careers/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Ness",
+        "url": "https://www.ness-tech.co.il/careers/",
         "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 12,
+      "batches_sent": 13,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [],
       "rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
-          "location": "United States",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: United States"
-        },
         {
           "company": "AllCloud",
           "title": "CloudOps Technical Lead Other  ·  Full-time",
@@ -148,6 +140,14 @@
           "location": "Romania",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: Romania"
+        },
+        {
+          "company": "apollo",
+          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
+          "location": "United States",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: United States"
         },
         {
           "company": "Buildots",
@@ -164,22 +164,6 @@
           "location": "Austin, US",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: Austin, US"
-        },
-        {
-          "company": "Check Point",
-          "title": "Area Manager, U.S. Healthcare East",
-          "url": "https://careers.checkpoint.com/jobs/2118454/area-manager-u-s-healthcare-east",
-          "location": "Philadelphia PA, United States",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: Philadelphia PA, United States"
-        },
-        {
-          "company": "Check Point",
-          "title": "Area Manager, U.S. Healthcare East (Remote)",
-          "url": "https://careers.checkpoint.com/jobs/2385379/area-manager-u-s-healthcare-east-remote",
-          "location": "Atlanta GA, United States",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: Atlanta GA, United States"
         },
         {
           "company": "Daylight",
@@ -212,348 +196,38 @@
           "location": "United States - Remote",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: United States - Remote"
+        },
+        {
+          "company": "Dialog",
+          "title": "AUTOMATION TEAM LEADER",
+          "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader",
+          "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 7: 10+ שנים"
+        },
+        {
+          "company": "Dialog",
+          "title": "ראש צוות מכונות",
+          "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer",
+          "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 7: לפחות 10 שנות ניסיון"
         }
       ],
       "final_approved_count": 0
     },
     "demoted_false_positives": [],
-    "conclusions": "ריצת הזחילה לא מצאה משרות מאושרות (final_approved_count: 0), בעיקר עקב שער מיקום (50 משרות נדחו) וסינון שנות ניסיון (15 משרות נדחו). בנוסף, נמצאו כשלים בעיבוד דפי SPA (כגון Cato Networks ו-Elbit) שלא החזירו קישורים למשרות כלל, וכן כשלים טכניים וחסמי גישה (403 ו-429) שמנעו סריקה של כ-64 חברות.",
+    "conclusions": "ריצת הזחילה סיימה 275 סריקות מוצלחות מתוך 338 חברות, אך מייצגת צווארון בקבוק משמעותי: מתוך 208 קישורים שנמצאו, 0 משרות אושרו בסוף התהליך (final_approved_count: 0). מערכת הסינון פסלה 50 משרות בשער המיקום (location_gate) ו-16 משרות בשער הניסיון (experience_gate), ושלב הבינה המלאכותית לא אישר אף משרה (approved_jobs ריק). בנוסף, קיימות תקלות טכניות מרובות כמו שגיאות 403 (24 מקרים), שגיאות SPA (7 מקרים) וחסימות LinkedIn (6 מקרים), המונעות גישה למשרות פוטנציאליות רבות.",
     "recommendations": [
-      "יש לשפר את מנגנוני הרינדור ל-SPA (כגון שימוש ב-Playwright עבור אתרים כמו Cato Networks ו-Elbit Systems) כדי למנוע אובדן של קישורי משרות.",
-      "מומלץ לבדוק ולעדכן את מנגנון שער המיקום (Location Gate), שכן חלק מהחברות הבינלאומיות מדווחות על משרות בחו\"ל למרות שהחברה פועלת בישראל, אך יש לוודא שאינן מסננות שגוי משרות מקומיות.",
-      "לטיפול בשגיאות 403 ו-429 (שגרמו ל-32 כישלונות בסך הכל), יש להוסיף מנגנוני השהייה (rate limiting) והחלפת פרוקסי / User-Agents.",
-      "כדאי לבחון מחדש את מדיניות סינון שנות הניסיון (min_yoe/max_yoe) כדי לוודא שמשרות בכירות בנות 8+ שנים לא נדחות אוטומטית כאשר הן רלוונטיות לפיתוח וניהול צוותים."
+      "יש לשפר את מנגנון הטיפול באתרים מבוססי SPA (כגון IBM ו-Elbit) מאחר שדווחו כשלונות עיבוד עקב אי-מציאת קישורי משרות לאחר הרינדור.",
+      "מומלץ לבדוק את מדיניות ה-Rate Limiting ושגיאות ה-403 (24 מקרים) וה-429 (11 מקרים), ולשלב מנגנוני User-Agent מתקדמים או פרוקסי כדי לצמצם חסימות מצד חברות האחסון וה-ATS.",
+      "יש לבחון מחדש את שער המיקום (location_gate שפסל 50 משרות) ולוודא שחברות בינלאומיות בעלות סניפים בישראל אינן נפסלות בטעות בגלל מיקום כללי במערכת.",
+      "כיוון ששלב ה-AI לא אישר אף משרה (0 משרות מאושרות), יש לבדוק את תקינות הפרומפט או את תאימות הגדרות תפקידי היעד (target_roles) מול המשרות הנאספות בפועל."
     ],
     "second_judge": [],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-04T19:30:12.136973+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 338,
-        "successful_scrapes": 274,
-        "failed_scrapes": 64,
-        "scrape_methods": {
-          "ats_api": 15,
-          "html": 257,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 24,
-          "Network exception: ConnectionError": 5,
-          "LinkedIn": 6,
-          "429": 11,
-          "SPA": 6,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "Timeout": 4,
-          "HTTP error 520": 1,
-          "Network exception: TooManyRedirects": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 771,
-        "unseen_candidates": 699,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 38,
-        "rejected_location_gate": 164,
-        "playwright_detail_fetch_cap_hits": 40
-      },
-      "location_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-          "page_location": "United States",
-          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
-        },
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Technical Lead Other  ·  Full-time",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Staff Application Security Engineer Staff Application Security Engineer • United States Apply",
-          "matched_phrase": "10+ years",
-          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Engineer, Detection and Response Staff Engineer, Detection and Response • United States Apply",
-          "matched_phrase": "8+ years",
-          "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3"
-        },
-        {
-          "company": "Dialog",
-          "title": "Test Engineer",
-          "matched_phrase": "לפחות 8 שנות ניסיון",
-          "url": "https://www.dialog.co.il/high-tech/jobs/hardware/test-engineer"
-        },
-        {
-          "company": "Dialog",
-          "title": "מהנדס אינטגרציה",
-          "matched_phrase": "8 שנות ניסיון",
-          "url": "https://www.dialog.co.il/high-tech/jobs/hardware/integration-engineer"
-        },
-        {
-          "company": "Dialog",
-          "title": "AUTOMATION TEAM LEADER",
-          "matched_phrase": "10+ שנים",
-          "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Humanz",
-          "url": "https://www.humanz.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 63,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "co-impact",
-            "title": "מפתח/ת WEB",
-            "url": "https://co-impact.org.il/jobs/5750-2/",
-            "location": "Israel",
-            "experience": "3+ years",
-            "text_snippet": "מפתח/ת WEB - קו אימפקט\nדלג לתוכן\nFacebook-f\nInstagram\nYoutube\nLinkedin\nEnglish\nالعربية\nטל: 04-8888974\nדוא\"ל: info@co-impact.org.il\nמפתח/ת WEB\n#5750\nתיאור תפקיד\nקבוצת דרייב מחפשת מפתח/ת\nעם יכולות\nFull Stack\nואוריינטציה תשתיתית, להשתלבות בפרויקטים פנימיים וחיצוניים הכוללים פיתוח מערכות\nWEB,\nאינטגרציות, עבודה מול שרתי\nLinux\nוסביבות\nProduction.\nהתפקיד כולל פיתוח מערכות\nWeb,\nחיבור למערכות ארגוניות, עבודה מול\nAPIs,\nטיפול בסיסי בסביבות\nLinux\nושותפות בתהליכי\nDeployment\nTroubleshooting.\nדרישות\nניסיון של 3+ שנים בפיתוח\nניסיון ב\nFrontend:\nJavaScript / TypeScript\nReact/Angular\nניסיון ב\nBackend\nNode.js / P"
-          },
-          {
-            "company": "Fetcherr",
-            "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
-            "url": "https://www.fetcherr.io/careers/position-1f_a5e",
-            "location": "Netanya / Tel Aviv, Israel",
-            "experience": "3+ years management, 4+ years data science",
-            "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
-          },
-          {
-            "company": "Logica-it",
-            "title": "Automation Team Lead (1101) תוכנה גוש דן",
-            "url": "https://logica-it.com/jobs/21302/",
-            "location": "Gush Dan / Petah Tikva",
-            "experience": "3 years in management, 6 years in automation development",
-            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nAutomation Team Lead (1101)\nמספר משרה:\n21302\nגוש דן\nראש צוות אוטומציה | Automation Team Lead\nלארגון מוביל דרוש/ה ראש צוות אוטומציה מנוסה לתפקיד ניהולי-טכנולוגי משמעותי, המשלב הובלת צוות מקצועי, פיתוח אוטומציה Hands-on וקידום חדשנות בעולמות האיכות, הפיתוח וה-AI.\nהתפקיד כולל אחריות על הובלת תחום האוטומציה והאיכות, ניהול מקצועי של מפתחי אוטומציה ובודקים ידניים, עבודה צמודה עם צוותי פיתוח וארכיטקטורה והטמעת פתרונות טכנולוגיים מתקדמים לשיפור תהליכי הבדיקות וה-Delivery.\nתחומי אחריות\nניהול והובלה מקצועית"
-          },
-          {
-            "company": "Applied Materials",
-            "title": "Senior Software Engineer & Scrum Master",
-            "url": "https://jobs.appliedmaterials.com/job/rehovot/senior-software-engineer-and-scrum-master/95/101691313136",
-            "location": "Rehovot, Israel",
-            "experience": "Hands-on senior software engineering role with leadership expectation suitable for 3-7 years",
-            "text_snippet": "Who We Are\nApplied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology.\nWhat We Offer\nLocation:\nRehovot,ISR\nYou’ll benefit from a suppor"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "apollo",
-            "title": "Staff Application Security Engineer Staff Application Security Engineer • United States Apply",
-            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
-            "location": "Unspecified",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 7: 10+ years"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Engineer, Detection and Response Staff Engineer, Detection and Response • United States Apply",
-            "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3",
-            "location": "Unspecified",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 7: 8+ years"
-          },
-          {
-            "company": "apollo",
-            "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-            "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
-            "location": "United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United States"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "CloudOps Technical Lead Other  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Senior ML Engineer Professional Services  ·  Full-time  ·  Senior",
-            "url": "https://allcloud.io/careers/co/romania/88.373/senior-ml-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "Buildots",
-            "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
-            "url": "https://buildots.com/careers/58.579/",
-            "location": "Chicago, US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Chicago, US"
-          }
-        ],
-        "final_approved_count": 2
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Fetcherr",
-          "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
-          "url": "https://www.fetcherr.io/careers/position-1f_a5e",
-          "location": "Netanya / Tel Aviv, Israel",
-          "experience": "3+ years management, 4+ years data science",
-          "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
-          "reason": "Role is Data Science Team Lead, which falls under excluded/unlisted management roles or Data Science; YOE requires 4+ years in data science and 3+ years management, exceeding the 3-7 years range limits/structure.",
-          "failed_checks": [
-            "is_target_role",
-            "is_matching_yoe"
-          ]
-        },
-        {
-          "company": "Logica-it",
-          "title": "Automation Team Lead (1101) תוכנה גוש דן",
-          "url": "https://logica-it.com/jobs/21302/",
-          "location": "Gush Dan / Petah Tikva",
-          "experience": "3 years in management, 6 years in automation development",
-          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nAutomation Team Lead (1101)\nמספר משרה:\n21302\nגוש דן\nראש צוות אוטומציה | Automation Team Lead\nלארגון מוביל דרוש/ה ראש צוות אוטומציה מנוסה לתפקיד ניהולי-טכנולוגי משמעותי, המשלב הובלת צוות מקצועי, פיתוח אוטומציה Hands-on וקידום חדשנות בעולמות האיכות, הפיתוח וה-AI.\nהתפקיד כולל אחריות על הובלת תחום האוטומציה והאיכות, ניהול מקצועי של מפתחי אוטומציה ובודקים ידניים, עבודה צמודה עם צוותי פיתוח וארכיטקטורה והטמעת פתרונות טכנולוגיים מתקדמים לשיפור תהליכי הבדיקות וה-Delivery.\nתחומי אחריות\nניהול והובלה מקצועית",
-          "reason": "Role is Automation Team Lead, and automation roles / QA team leading are excluded by the excluded_roles list (matches manual QA / testing domain context) and requires 6 years automation + 3 years management.",
-          "failed_checks": [
-            "is_target_role",
-            "is_matching_yoe"
-          ]
-        }
-      ],
-      "conclusions": "ריצת הזחילה סבלה ממספר צווארי בקבוק משמעותיים: 64 כישלונות גירוד (בפרט שגיאות 403 ו-429) ומגבלות רינדור ב-SPAs (כגון Elbit ו-Humanz) מנעו איסוף משרות פוטנציאליות. בנוסף, סינון מיקום אגרסיבי דחה 164 משרות, וחלק מהמשרות שאוכלסו על ידי ה-AI אינן עומדות במדויק בדרישות התפקיד או הניסיון (כגון תפקידי Data Science או Automation שצריכים להיות מוחרגים).",
-      "recommendations": [
-        "יש לטפל ב-24 שגיאות ה-403 ו-11 שגיאות ה-429 על ידי הוספת השהיות (rate limiting) והחלפת פרוקסי או User-Agents כדי לצמצם את כשלונות הגירוד.",
-        "יש לשפר את הטיפול בעמודי SPA עבור חברות כמו Elbit Systems ו-Humanz (שנכשלו עקב חוסר בקישורי משרות לאחר רינדור) על ידי שימוש מורחב ב-Playwright או המתנה ארוכה יותר לטעינת הדף.",
-        "יש להדק את בקרת הסינון של ה-AI עבור תפקידי Data Science ו-Automation Team Lead, שכן הם סוננו שלא בצדק או אושרו למרות השתייכותם לרשימת התפקידים המוחרגים.",
-        "יש לבחון מחדש את שער סינון המיקום (Location Gate) שדחה 164 משרות, כדי לוודא שאין משרות רלוונטיות בישראל שפספסו עקב זיהוי מיקום שגוי."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Meets all criteria: Full Stack / Web Developer role matching target roles, 3+ years experience fits the 3-7 range, and location is explicitly Israel."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": false,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Role is Data Science Team Lead, which falls under excluded/unlisted management roles or Data Science; YOE requires 4+ years in data science and 3+ years management, exceeding the 3-7 years range limits/structure."
-        },
-        {
-          "job_index": 3,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": false,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Role is Automation Team Lead, and automation roles / QA team leading are excluded by the excluded_roles list (matches manual QA / testing domain context) and requires 6 years automation + 3 years management."
-        },
-        {
-          "job_index": 4,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Software Engineer & Scrum Master role in Rehovot, Israel, fits target roles and the configured experience range."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-05T15:57:00.765502+00:00",
       "status": "completed",
@@ -1558,6 +1232,234 @@
         "מומלץ לבדוק ולעדכן את מנגנון שער המיקום (Location Gate), שכן חלק מהחברות הבינלאומיות מדווחות על משרות בחו\"ל למרות שהחברה פועלת בישראל, אך יש לוודא שאינן מסננות שגוי משרות מקומיות.",
         "לטיפול בשגיאות 403 ו-429 (שגרמו ל-32 כישלונות בסך הכל), יש להוסיף מנגנוני השהייה (rate limiting) והחלפת פרוקסי / User-Agents.",
         "כדאי לבחון מחדש את מדיניות סינון שנות הניסיון (min_yoe/max_yoe) כדי לוודא שמשרות בכירות בנות 8+ שנים לא נדחות אוטומטית כאשר הן רלוונטיות לפיתוח וניהול צוותים."
+      ],
+      "second_judge": [],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-07T00:21:28.561975+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 338,
+        "successful_scrapes": 275,
+        "failed_scrapes": 63,
+        "scrape_methods": {
+          "ats_api": 15,
+          "html": 259,
+          "playwright": 1,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "SPA": 7,
+          "HTTP error 247": 1,
+          "Timeout": 3,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 208,
+        "unseen_candidates": 166,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 16,
+        "rejected_location_gate": 50,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Technical Lead Other  ·  Full-time",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
+        },
+        {
+          "company": "apollo",
+          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+          "page_location": "United States",
+          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
+        },
+        {
+          "company": "Buildots",
+          "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
+          "page_location": "Chicago, US",
+          "url": "https://buildots.com/careers/58.579/"
+        },
+        {
+          "company": "Buildots",
+          "title": "Global Travel Manager Full-time Austin, Texas Read more",
+          "page_location": "Austin, US",
+          "url": "https://buildots.com/careers/58.579-F0.60F/"
+        },
+        {
+          "company": "Daylight",
+          "title": "Regional Channel Manager - Central",
+          "page_location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Dialog",
+          "title": "AUTOMATION TEAM LEADER",
+          "matched_phrase": "10+ שנים",
+          "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader"
+        },
+        {
+          "company": "Dialog",
+          "title": "ראש צוות מכונות",
+          "matched_phrase": "לפחות 10 שנות ניסיון",
+          "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer"
+        },
+        {
+          "company": "hiBob",
+          "title": "Finops Lead Permanent | Israel",
+          "matched_phrase": "10+ years",
+          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/faa5807c-2256-4e74-9f3f-7e15e083d667"
+        },
+        {
+          "company": "hiBob",
+          "title": "Engineering Team Lead Permanent | Israel",
+          "matched_phrase": "10+ years of hands-on",
+          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/6232065a-200e-4026-8e83-928afd455252"
+        },
+        {
+          "company": "ICL Group",
+          "title": "ESG Global Reporting and Performance Manager",
+          "matched_phrase": "8+ years of experience",
+          "url": "https://careers.icl-group.com/job/Tel-Aviv-ESG-Global-Reporting-and-Performance-Manager/1371028057/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "IBM",
+          "url": "https://www.ibm.com/careers/search?q=israel",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Humanz",
+          "url": "https://www.humanz.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 13,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [],
+        "rejected_sample": [
+          {
+            "company": "AllCloud",
+            "title": "CloudOps Technical Lead Other  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "apollo",
+            "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+            "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
+            "location": "United States",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States"
+          },
+          {
+            "company": "Buildots",
+            "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
+            "url": "https://buildots.com/careers/58.579/",
+            "location": "Chicago, US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Chicago, US"
+          },
+          {
+            "company": "Buildots",
+            "title": "Global Travel Manager Full-time Austin, Texas Read more",
+            "url": "https://buildots.com/careers/58.579-F0.60F/",
+            "location": "Austin, US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Austin, US"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - Central",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - Northeast",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487922009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - South",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4532967009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - West",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488001009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Dialog",
+            "title": "AUTOMATION TEAM LEADER",
+            "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader",
+            "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 7: 10+ שנים"
+          },
+          {
+            "company": "Dialog",
+            "title": "ראש צוות מכונות",
+            "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer",
+            "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 7: לפחות 10 שנות ניסיון"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [],
+      "conclusions": "ריצת הזחילה סיימה 275 סריקות מוצלחות מתוך 338 חברות, אך מייצגת צווארון בקבוק משמעותי: מתוך 208 קישורים שנמצאו, 0 משרות אושרו בסוף התהליך (final_approved_count: 0). מערכת הסינון פסלה 50 משרות בשער המיקום (location_gate) ו-16 משרות בשער הניסיון (experience_gate), ושלב הבינה המלאכותית לא אישר אף משרה (approved_jobs ריק). בנוסף, קיימות תקלות טכניות מרובות כמו שגיאות 403 (24 מקרים), שגיאות SPA (7 מקרים) וחסימות LinkedIn (6 מקרים), המונעות גישה למשרות פוטנציאליות רבות.",
+      "recommendations": [
+        "יש לשפר את מנגנון הטיפול באתרים מבוססי SPA (כגון IBM ו-Elbit) מאחר שדווחו כשלונות עיבוד עקב אי-מציאת קישורי משרות לאחר הרינדור.",
+        "מומלץ לבדוק את מדיניות ה-Rate Limiting ושגיאות ה-403 (24 מקרים) וה-429 (11 מקרים), ולשלב מנגנוני User-Agent מתקדמים או פרוקסי כדי לצמצם חסימות מצד חברות האחסון וה-ATS.",
+        "יש לבחון מחדש את שער המיקום (location_gate שפסל 50 משרות) ולוודא שחברות בינלאומיות בעלות סניפים בישראל אינן נפסלות בטעות בגלל מיקום כללי במערכת.",
+        "כיוון ששלב ה-AI לא אישר אף משרה (0 משרות מאושרות), יש לבדוק את תקינות הפרומפט או את תאימות הגדרות תפקידי היעד (target_roles) מול המשרות הנאספות בפועל."
       ],
       "second_judge": [],
       "audit_status": "completed"
