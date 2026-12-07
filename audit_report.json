@@ -1,53 +1,54 @@
 {
   "last_run": {
-    "timestamp": "2026-12-07T00:21:28.561975+00:00",
+    "timestamp": "2026-12-07T19:45:45.254703+00:00",
     "status": "completed",
     "companies": {
       "total": 338,
-      "successful_scrapes": 275,
-      "failed_scrapes": 63,
+      "successful_scrapes": 277,
+      "failed_scrapes": 61,
       "scrape_methods": {
         "ats_api": 15,
         "html": 259,
-        "playwright": 1,
+        "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 24,
+        "403": 23,
         "Network exception: ConnectionError": 5,
+        "SPA": 9,
         "LinkedIn": 6,
-        "429": 11,
+        "429": 5,
         "Network exception: SSLError": 2,
-        "SPA": 7,
         "HTTP error 247": 1,
-        "Timeout": 3,
+        "Timeout": 4,
         "HTTP error 400": 1,
         "HTTP error 520": 1,
         "HTTP error 491": 1,
+        "HTTP error 500": 2,
         "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 208,
+      "candidate_links_found": 207,
       "unseen_candidates": 166,
       "skipped_short_description": 0,
       "rejected_excessive_min_yoe": 16,
-      "rejected_location_gate": 50,
+      "rejected_location_gate": 53,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
-      {
-        "company": "AllCloud",
-        "title": "CloudOps Technical Lead Other  ·  Full-time",
-        "page_location": "Romania",
-        "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
-      },
       {
         "company": "apollo",
         "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
         "page_location": "United States",
         "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
+      },
+      {
+        "company": "AllCloud",
+        "title": "CloudOps Technical Lead Other  ·  Full-time",
+        "page_location": "Romania",
+        "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
       },
       {
         "company": "Buildots",
@@ -102,8 +103,18 @@
     ],
     "spa_failures_sample": [
       {
+        "company": "Broadcom Israel",
+        "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+        "reason": "No job links found after rendering"
+      },
+      {
         "company": "Elbit Systems Ltd",
         "url": "https://elbitsystemscareer.com/jobs/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "FLEX",
+        "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
         "reason": "No job links found after rendering"
       },
       {
@@ -115,32 +126,31 @@
         "company": "IBM",
         "url": "https://www.ibm.com/careers/search?q=israel",
         "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Humanz",
-        "url": "https://www.humanz.com/careers/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Ness",
-        "url": "https://www.ness-tech.co.il/careers/",
-        "reason": "No job links found after rendering"
       }
     ],
     "ai": {
       "batches_sent": 13,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
-      "approved_jobs": [],
-      "rejected_sample": [
+      "approved_jobs": [
         {
-          "company": "AllCloud",
-          "title": "CloudOps Technical Lead Other  ·  Full-time",
-          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
-          "location": "Romania",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: Romania"
+          "company": "Fetcherr",
+          "title": "Data Science Team Lead Data Wrocław Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-1f_a5e-a2_605",
+          "location": "Tel Aviv / Netanya / Wrocław",
+          "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+          "text_snippet": "Data Science Team Lead - Wrocław | Fetcherr\nData\nWrocław\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
         },
+        {
+          "company": "Fetcherr",
+          "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-1f_a5e",
+          "location": "Netanya",
+          "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+          "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
+        }
+      ],
+      "rejected_sample": [
         {
           "company": "apollo",
           "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
@@ -148,6 +158,14 @@
           "location": "United States",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: United States"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Technical Lead Other  ·  Full-time",
+          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
+          "location": "Romania",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: Romania"
         },
         {
           "company": "Buildots",
@@ -216,278 +234,61 @@
       ],
       "final_approved_count": 0
     },
-    "demoted_false_positives": [],
-    "conclusions": "ריצת הזחילה סיימה 275 סריקות מוצלחות מתוך 338 חברות, אך מייצגת צווארון בקבוק משמעותי: מתוך 208 קישורים שנמצאו, 0 משרות אושרו בסוף התהליך (final_approved_count: 0). מערכת הסינון פסלה 50 משרות בשער המיקום (location_gate) ו-16 משרות בשער הניסיון (experience_gate), ושלב הבינה המלאכותית לא אישר אף משרה (approved_jobs ריק). בנוסף, קיימות תקלות טכניות מרובות כמו שגיאות 403 (24 מקרים), שגיאות SPA (7 מקרים) וחסימות LinkedIn (6 מקרים), המונעות גישה למשרות פוטנציאליות רבות.",
-    "recommendations": [
-      "יש לשפר את מנגנון הטיפול באתרים מבוססי SPA (כגון IBM ו-Elbit) מאחר שדווחו כשלונות עיבוד עקב אי-מציאת קישורי משרות לאחר הרינדור.",
-      "מומלץ לבדוק את מדיניות ה-Rate Limiting ושגיאות ה-403 (24 מקרים) וה-429 (11 מקרים), ולשלב מנגנוני User-Agent מתקדמים או פרוקסי כדי לצמצם חסימות מצד חברות האחסון וה-ATS.",
-      "יש לבחון מחדש את שער המיקום (location_gate שפסל 50 משרות) ולוודא שחברות בינלאומיות בעלות סניפים בישראל אינן נפסלות בטעות בגלל מיקום כללי במערכת.",
-      "כיוון ששלב ה-AI לא אישר אף משרה (0 משרות מאושרות), יש לבדוק את תקינות הפרומפט או את תאימות הגדרות תפקידי היעד (target_roles) מול המשרות הנאספות בפועל."
+    "demoted_false_positives": [
+      {
+        "company": "Fetcherr",
+        "title": "Data Science Team Lead Data Wrocław Full-time Apply Now",
+        "url": "https://www.fetcherr.io/careers/position-1f_a5e-a2_605",
+        "location": "Tel Aviv / Netanya / Wrocław",
+        "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+        "text_snippet": "Data Science Team Lead - Wrocław | Fetcherr\nData\nWrocław\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
+        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science').",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      },
+      {
+        "company": "Fetcherr",
+        "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
+        "url": "https://www.fetcherr.io/careers/position-1f_a5e",
+        "location": "Netanya",
+        "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+        "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
+        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science').",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      }
     ],
-    "second_judge": [],
+    "conclusions": "ריצת הזחילה סבלה מכשלים תפעולעיים משמעותיים (כ-61 כישלונות בסריקה, מתוכם 23 שגיאות 403 ו-9 תקלות SPA באתרים מרכזיים כגון IBM ו-Elbit). בנוסף, מודל ה-AI אישר באופן שגוי משרות בתחום ה-Data Science למרות שהוגדרו מראש כמקצועות מוחרגים (excluded_roles), מה שמעיד על חוסר דיוק בסינון התפקידים.",
+    "recommendations": [
+      "יש לעדכן את הנחיות הפרומפט או את לוגיקת הסינון של ה-AI כך שתאכוף בקפדנות את רשימת ה-excluded_roles (לדוגמה, חסימה מוחלטת של Data Science Team Lead בהתאם להגדרה).",
+      "יש לשפר את מנגנוני הטיפול ב-SPA ובשגיאות 403 (כגון שילוב Playwright או סבסוד פרוקסי מתקדם), מאחר ש-61 כישלונות סריקה פוגעים משמעותית בהיקף המשרות הנאספות.",
+      "מומלץ להוסיף מנגנון ולידציה אוטומטי נוסף (Guardrails) שיסנן משרות שאינן עומדות בתפקידי ה-Target המוגדרים טרם אישורן הסופי."
+    ],
+    "second_judge": [
+      {
+        "job_index": 1,
+        "is_single_specific_job": true,
+        "is_target_role": false,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science')."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_job": true,
+        "is_target_role": false,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science')."
+      }
+    ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-05T15:57:00.765502+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 338,
-        "successful_scrapes": 276,
-        "failed_scrapes": 62,
-        "scrape_methods": {
-          "ats_api": 15,
-          "html": 257,
-          "playwright": 4,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 25,
-          "Network exception: ConnectionError": 5,
-          "LinkedIn": 6,
-          "429": 9,
-          "SPA": 6,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 4,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 805,
-        "unseen_candidates": 731,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 39,
-        "rejected_location_gate": 174,
-        "playwright_detail_fetch_cap_hits": 58
-      },
-      "location_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-          "page_location": "United States",
-          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
-        },
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Technical Lead Other  ·  Full-time",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Staff Application Security Engineer Staff Application Security Engineer • United States Apply",
-          "matched_phrase": "10+ years",
-          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Engineer, Detection and Response Staff Engineer, Detection and Response • United States Apply",
-          "matched_phrase": "8+ years",
-          "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3"
-        },
-        {
-          "company": "Dialog",
-          "title": "Test Engineer",
-          "matched_phrase": "לפחות 8 שנות ניסיון",
-          "url": "https://www.dialog.co.il/high-tech/jobs/hardware/test-engineer"
-        },
-        {
-          "company": "Dialog",
-          "title": "מהנדס אינטגרציה",
-          "matched_phrase": "8 שנות ניסיון",
-          "url": "https://www.dialog.co.il/high-tech/jobs/hardware/integration-engineer"
-        },
-        {
-          "company": "Dialog",
-          "title": "AUTOMATION TEAM LEADER",
-          "matched_phrase": "10+ שנים",
-          "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Humanz",
-          "url": "https://www.humanz.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 65,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Fetcherr",
-            "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
-            "url": "https://www.fetcherr.io/careers/position-1f_a5e",
-            "location": "Netanya",
-            "experience": "3+ years leading team, 4+ years in data science",
-            "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "apollo",
-            "title": "Staff Application Security Engineer Staff Application Security Engineer • United States Apply",
-            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
-            "location": "Unspecified",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 7: 10+ years"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Engineer, Detection and Response Staff Engineer, Detection and Response • United States Apply",
-            "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3",
-            "location": "Unspecified",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 7: 8+ years"
-          },
-          {
-            "company": "apollo",
-            "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-            "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
-            "location": "United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United States"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "CloudOps Technical Lead Other  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Senior ML Engineer Professional Services  ·  Full-time  ·  Senior",
-            "url": "https://allcloud.io/careers/co/romania/88.373/senior-ml-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "Buildots",
-            "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
-            "url": "https://buildots.com/careers/58.579/",
-            "location": "Chicago, US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Chicago, US"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Fetcherr",
-          "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
-          "url": "https://www.fetcherr.io/careers/position-1f_a5e",
-          "location": "Netanya",
-          "experience": "3+ years leading team, 4+ years in data science",
-          "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
-          "reason": "Role is 'Data Science Team Lead', which is not in target_roles and falls under excluded categories like Data Science.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "ריצת הזחילה מציגה אחוזי הצלחה סבירים בסריקת אתרים (276 הצלחות מתוך 338), אך ישנו צוואר בקבוק משמעותי בשגיאות 403 (25 מקרים) ובאתרי SPA (6 כשלונות רינדור). בנוסף, משרות רבות נפסלות על מיקום שלא בצדק או שגוי מבחינת התאמה לתפקידי היעד (כפי שנראה במשרה המאושרת היחידה שהיא Data Science Team Lead למרות שאינה ברשימת המשרות המוגדרת).",
-      "recommendations": [
-        "יש לעדכן את מסנני תפקידי היעד או את אימות ה-AI כדי למנוע אישור משרות שאינן ברשימת ה-target_roles המוגדרת (כגון Data Science Team Lead שנמצאה ב-Fetcherr).",
-        "מומלץ לטפל בשגיאות ה-403 וה-429 באמצעות הוספת מנגנוני User-Agent מתחלפים או השהיות (Rate Limiting) כדי לשפר את כיסוי החברות.",
-        "יש לשפר את מנגנון הרינדור לאתרי SPA (כגון Elbit Systems ו-Humanz) אשר מחזירים 0 משרות לאחר רינדור.",
-        "יש לבדוק את יעילות סינון המיקום (location_gate), אשר פסל 174 משרות, ולוודא שחברות בינלאומיות המעסיקות בישראל אינן נפסלות בטעות בגלל מטה בחו\"ל."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Role is 'Data Science Team Lead', which is not in target_roles and falls under excluded categories like Data Science."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-05T16:43:18.292115+00:00",
       "status": "completed",
@@ -1462,6 +1263,295 @@
         "כיוון ששלב ה-AI לא אישר אף משרה (0 משרות מאושרות), יש לבדוק את תקינות הפרומפט או את תאימות הגדרות תפקידי היעד (target_roles) מול המשרות הנאספות בפועל."
       ],
       "second_judge": [],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-07T19:45:45.254703+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 338,
+        "successful_scrapes": 277,
+        "failed_scrapes": 61,
+        "scrape_methods": {
+          "ats_api": 15,
+          "html": 259,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 23,
+          "Network exception: ConnectionError": 5,
+          "SPA": 9,
+          "LinkedIn": 6,
+          "429": 5,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 4,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 500": 2,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 207,
+        "unseen_candidates": 166,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 16,
+        "rejected_location_gate": 53,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "apollo",
+          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+          "page_location": "United States",
+          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Technical Lead Other  ·  Full-time",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
+        },
+        {
+          "company": "Buildots",
+          "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
+          "page_location": "Chicago, US",
+          "url": "https://buildots.com/careers/58.579/"
+        },
+        {
+          "company": "Buildots",
+          "title": "Global Travel Manager Full-time Austin, Texas Read more",
+          "page_location": "Austin, US",
+          "url": "https://buildots.com/careers/58.579-F0.60F/"
+        },
+        {
+          "company": "Daylight",
+          "title": "Regional Channel Manager - Central",
+          "page_location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Dialog",
+          "title": "AUTOMATION TEAM LEADER",
+          "matched_phrase": "10+ שנים",
+          "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader"
+        },
+        {
+          "company": "Dialog",
+          "title": "ראש צוות מכונות",
+          "matched_phrase": "לפחות 10 שנות ניסיון",
+          "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer"
+        },
+        {
+          "company": "hiBob",
+          "title": "Finops Lead Permanent | Israel",
+          "matched_phrase": "10+ years",
+          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/faa5807c-2256-4e74-9f3f-7e15e083d667"
+        },
+        {
+          "company": "hiBob",
+          "title": "Engineering Team Lead Permanent | Israel",
+          "matched_phrase": "10+ years of hands-on",
+          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/6232065a-200e-4026-8e83-928afd455252"
+        },
+        {
+          "company": "ICL Group",
+          "title": "ESG Global Reporting and Performance Manager",
+          "matched_phrase": "8+ years of experience",
+          "url": "https://careers.icl-group.com/job/Tel-Aviv-ESG-Global-Reporting-and-Performance-Manager/1371028057/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Broadcom Israel",
+          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "FLEX",
+          "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "IBM",
+          "url": "https://www.ibm.com/careers/search?q=israel",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 13,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Fetcherr",
+            "title": "Data Science Team Lead Data Wrocław Full-time Apply Now",
+            "url": "https://www.fetcherr.io/careers/position-1f_a5e-a2_605",
+            "location": "Tel Aviv / Netanya / Wrocław",
+            "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+            "text_snippet": "Data Science Team Lead - Wrocław | Fetcherr\nData\nWrocław\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
+          },
+          {
+            "company": "Fetcherr",
+            "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
+            "url": "https://www.fetcherr.io/careers/position-1f_a5e",
+            "location": "Netanya",
+            "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+            "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "apollo",
+            "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+            "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
+            "location": "United States",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States"
+          },
+          {
+            "company": "AllCloud",
+            "title": "CloudOps Technical Lead Other  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "Buildots",
+            "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
+            "url": "https://buildots.com/careers/58.579/",
+            "location": "Chicago, US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Chicago, US"
+          },
+          {
+            "company": "Buildots",
+            "title": "Global Travel Manager Full-time Austin, Texas Read more",
+            "url": "https://buildots.com/careers/58.579-F0.60F/",
+            "location": "Austin, US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Austin, US"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - Central",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - Northeast",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487922009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - South",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4532967009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - West",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488001009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Dialog",
+            "title": "AUTOMATION TEAM LEADER",
+            "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader",
+            "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 7: 10+ שנים"
+          },
+          {
+            "company": "Dialog",
+            "title": "ראש צוות מכונות",
+            "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer",
+            "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 7: לפחות 10 שנות ניסיון"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Fetcherr",
+          "title": "Data Science Team Lead Data Wrocław Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-1f_a5e-a2_605",
+          "location": "Tel Aviv / Netanya / Wrocław",
+          "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+          "text_snippet": "Data Science Team Lead - Wrocław | Fetcherr\nData\nWrocław\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
+          "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science').",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        },
+        {
+          "company": "Fetcherr",
+          "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-1f_a5e",
+          "location": "Netanya",
+          "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
+          "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
+          "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science').",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה סבלה מכשלים תפעולעיים משמעותיים (כ-61 כישלונות בסריקה, מתוכם 23 שגיאות 403 ו-9 תקלות SPA באתרים מרכזיים כגון IBM ו-Elbit). בנוסף, מודל ה-AI אישר באופן שגוי משרות בתחום ה-Data Science למרות שהוגדרו מראש כמקצועות מוחרגים (excluded_roles), מה שמעיד על חוסר דיוק בסינון התפקידים.",
+      "recommendations": [
+        "יש לעדכן את הנחיות הפרומפט או את לוגיקת הסינון של ה-AI כך שתאכוף בקפדנות את רשימת ה-excluded_roles (לדוגמה, חסימה מוחלטת של Data Science Team Lead בהתאם להגדרה).",
+        "יש לשפר את מנגנוני הטיפול ב-SPA ובשגיאות 403 (כגון שילוב Playwright או סבסוד פרוקסי מתקדם), מאחר ש-61 כישלונות סריקה פוגעים משמעותית בהיקף המשרות הנאספות.",
+        "מומלץ להוסיף מנגנון ולידציה אוטומטי נוסף (Guardrails) שיסנן משרות שאינן עומדות בתפקידי ה-Target המוגדרים טרם אישורן הסופי."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science')."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science')."
+        }
+      ],
       "audit_status": "completed"
     }
   ]
