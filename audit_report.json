@@ -1,49 +1,42 @@
 {
   "last_run": {
-    "timestamp": "2026-12-07T19:45:45.254703+00:00",
+    "timestamp": "2026-12-08T18:38:44.006412+00:00",
     "status": "completed",
     "companies": {
       "total": 338,
-      "successful_scrapes": 277,
-      "failed_scrapes": 61,
+      "successful_scrapes": 276,
+      "failed_scrapes": 62,
       "scrape_methods": {
         "ats_api": 15,
-        "html": 259,
+        "html": 258,
         "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 23,
         "Network exception: ConnectionError": 5,
-        "SPA": 9,
         "LinkedIn": 6,
-        "429": 5,
+        "429": 9,
+        "SPA": 7,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 4,
         "HTTP error 400": 1,
+        "Timeout": 5,
         "HTTP error 520": 1,
         "HTTP error 491": 1,
-        "HTTP error 500": 2,
         "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 207,
-      "unseen_candidates": 166,
+      "candidate_links_found": 192,
+      "unseen_candidates": 156,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 16,
-      "rejected_location_gate": 53,
+      "rejected_excessive_min_yoe": 15,
+      "rejected_location_gate": 55,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
-      {
-        "company": "apollo",
-        "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-        "page_location": "United States",
-        "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
-      },
       {
         "company": "AllCloud",
         "title": "CloudOps Technical Lead Other  ·  Full-time",
@@ -67,6 +60,12 @@
         "title": "Regional Channel Manager - Central",
         "page_location": "United States - Remote",
         "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009"
+      },
+      {
+        "company": "Daylight",
+        "title": "Regional Channel Manager - Northeast",
+        "page_location": "United States - Remote",
+        "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487922009"
       }
     ],
     "yoe_rejected_sample": [
@@ -103,18 +102,8 @@
     ],
     "spa_failures_sample": [
       {
-        "company": "Broadcom Israel",
-        "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-        "reason": "No job links found after rendering"
-      },
-      {
         "company": "Elbit Systems Ltd",
         "url": "https://elbitsystemscareer.com/jobs/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "FLEX",
-        "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
         "reason": "No job links found after rendering"
       },
       {
@@ -126,39 +115,41 @@
         "company": "IBM",
         "url": "https://www.ibm.com/careers/search?q=israel",
         "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Humanz",
+        "url": "https://www.humanz.com/careers/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Ness",
+        "url": "https://www.ness-tech.co.il/careers/",
+        "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 13,
+      "batches_sent": 11,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Fetcherr",
-          "title": "Data Science Team Lead Data Wrocław Full-time Apply Now",
-          "url": "https://www.fetcherr.io/careers/position-1f_a5e-a2_605",
-          "location": "Tel Aviv / Netanya / Wrocław",
-          "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
-          "text_snippet": "Data Science Team Lead - Wrocław | Fetcherr\nData\nWrocław\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
+          "company": "Legit Security",
+          "title": "Engineering Team Lead",
+          "url": "https://www.comeet.com/jobs/legitsecurity.com/37.004/software-eng-team-lead/6A.37E",
+          "location": "Israel",
+          "experience": "5+ years of software engineering experience, 1+ year as a Team Lead",
+          "text_snippet": "Software Eng Team Lead at Legit Security\nLegit Security\nAll Jobs\nSoftware Eng Team Lead\nEngineering\nIsrael\nDescription\nWe are a well-funded cybersecurity startup backed by top tier VCs. Our mission is to solve some of the most challenging problems in the security of software– how to make AI-first organizations release applications fast and stay secure, leveraging AI agents to create secure code and fix vulnerabilities.\nWe are in a fast-growing, new space and looking to lead this new era of application security where AI write code.\nThe Role\nWe are looking for an experienced Engineering Team Lea"
         },
         {
-          "company": "Fetcherr",
-          "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
-          "url": "https://www.fetcherr.io/careers/position-1f_a5e",
-          "location": "Netanya",
-          "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
-          "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind"
+          "company": "Sygnia",
+          "title": "Advanced Monitoring Team Leader",
+          "url": "https://www.sygnia.co/careers/co/israel/E0.677/advanced-monitoring-team-leader/all",
+          "location": "Tel Aviv",
+          "experience": "Team leader role accepting mid-to-senior profiles",
+          "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading- edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security "
         }
       ],
       "rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
-          "location": "United States",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: United States"
-        },
         {
           "company": "AllCloud",
           "title": "CloudOps Technical Lead Other  ·  Full-time",
@@ -230,358 +221,62 @@
           "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 7: לפחות 10 שנות ניסיון"
+        },
+        {
+          "company": "apollo",
+          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
+          "location": "United States",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: United States"
         }
       ],
-      "final_approved_count": 0
+      "final_approved_count": 1
     },
     "demoted_false_positives": [
       {
-        "company": "Fetcherr",
-        "title": "Data Science Team Lead Data Wrocław Full-time Apply Now",
-        "url": "https://www.fetcherr.io/careers/position-1f_a5e-a2_605",
-        "location": "Tel Aviv / Netanya / Wrocław",
-        "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
-        "text_snippet": "Data Science Team Lead - Wrocław | Fetcherr\nData\nWrocław\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
-        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science').",
+        "company": "Sygnia",
+        "title": "Advanced Monitoring Team Leader",
+        "url": "https://www.sygnia.co/careers/co/israel/E0.677/advanced-monitoring-team-leader/all",
+        "location": "Tel Aviv",
+        "experience": "Team leader role accepting mid-to-senior profiles",
+        "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading- edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security ",
+        "reason": "Matches target role Advanced Monitoring Team Leader, experience text accepts mid-to-senior profiles within range, located in Tel Aviv (Israel), and is a specific vacancy.",
         "failed_checks": [
-          "is_target_role"
-        ]
-      },
-      {
-        "company": "Fetcherr",
-        "title": "Data Science Team Lead Data Netanya Full-time Apply Now",
-        "url": "https://www.fetcherr.io/careers/position-1f_a5e",
-        "location": "Netanya",
-        "experience": "3+ years of proven experience leading/managing, 4+ years in data science.",
-        "text_snippet": "Data Science Team Lead - Netanya | Fetcherr\nData\nNetanya\nFull-time\nData Science Team Lead\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is ind",
-        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science').",
-        "failed_checks": [
-          "is_target_role"
+          "is_single_specific_job"
         ]
       }
     ],
-    "conclusions": "ריצת הזחילה סבלה מכשלים תפעולעיים משמעותיים (כ-61 כישלונות בסריקה, מתוכם 23 שגיאות 403 ו-9 תקלות SPA באתרים מרכזיים כגון IBM ו-Elbit). בנוסף, מודל ה-AI אישר באופן שגוי משרות בתחום ה-Data Science למרות שהוגדרו מראש כמקצועות מוחרגים (excluded_roles), מה שמעיד על חוסר דיוק בסינון התפקידים.",
+    "conclusions": "ריצת הזחילה מצביעה על יעילות מסוימת בסינון משרות מחוץ לישראל ובטווח הניסיון, אך סובלת מכשלים משמעותיים: 62 כישלונות סריקה (מתוכם 23 שגיאות 403 ו-9 שגיאות 429) מעידים על חסימת אתרים ואתגרי Rate Limit. בנוסף, יש נפילות בטעינת אתרי SPA (כגון IBM ו-Elbit) שלא החזירו קישורים למשרות לאחר רינדור.",
     "recommendations": [
-      "יש לעדכן את הנחיות הפרומפט או את לוגיקת הסינון של ה-AI כך שתאכוף בקפדנות את רשימת ה-excluded_roles (לדוגמה, חסימה מוחלטת של Data Science Team Lead בהתאם להגדרה).",
-      "יש לשפר את מנגנוני הטיפול ב-SPA ובשגיאות 403 (כגון שילוב Playwright או סבסוד פרוקסי מתקדם), מאחר ש-61 כישלונות סריקה פוגעים משמעותית בהיקף המשרות הנאספות.",
-      "מומלץ להוסיף מנגנון ולידציה אוטומטי נוסף (Guardrails) שיסנן משרות שאינן עומדות בתפקידי ה-Target המוגדרים טרם אישורן הסופי."
+      "יש להוסיף מנגנון השהיה (Delay) ורוטציית כתובות IP או User-Agents כדי לצמצם את 23 שגיאות ה-403 ו-9 שגיאות ה-429 שנצפו בסינון.",
+      "נדרש לשפר את מנוע הרינדור של אתרי SPA (כגון Elbit ו-IBM המופיעים ב-spa_failures_sample), שכן הם לא החזירו קישורים כלל לאחר רינדור.",
+      "מומלץ להרחיב ולהתאים את זיהוי המיקום עבור אתרים ישראליים המשתמשים בטקסט בעברית בלבד (כמו בדוגמאות של Dialog), למניעת תקלות בחילוץ מיקום.",
+      "יש לבחון את 62 כישלונות הסריקה (סקראפינג) כדי לוודא שחברות מרכזיות לא מפספסות לחלוטין את שלב איסוף המשרות."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": false,
+        "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": false,
-        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science')."
+        "approved": true,
+        "reason": "Matches target role Engineering Team Lead, requires 5+ years total / 1+ as lead which fits the 3-7 range well, located in Israel, and is a specific valid vacancy."
       },
       {
         "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": false,
+        "is_single_specific_join": true,
+        "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": false,
-        "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science')."
+        "approved": true,
+        "reason": "Matches target role Advanced Monitoring Team Leader, experience text accepts mid-to-senior profiles within range, located in Tel Aviv (Israel), and is a specific vacancy."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-05T16:43:18.292115+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 338,
-        "successful_scrapes": 273,
-        "failed_scrapes": 65,
-        "scrape_methods": {
-          "ats_api": 15,
-          "html": 257,
-          "playwright": 1,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 23,
-          "Network exception: ConnectionError": 5,
-          "SPA": 9,
-          "LinkedIn": 6,
-          "429": 10,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "Timeout": 5,
-          "HTTP error 202": 2,
-          "HTTP error 491": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 216,
-        "unseen_candidates": 161,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 15,
-        "rejected_location_gate": 51,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-          "page_location": "United States",
-          "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Technical Lead Other  ·  Full-time",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
-        },
-        {
-          "company": "Buildots",
-          "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
-          "page_location": "Chicago, US",
-          "url": "https://buildots.com/careers/58.579/"
-        },
-        {
-          "company": "Buildots",
-          "title": "Global Travel Manager Full-time Austin, Texas Read more",
-          "page_location": "Austin, US",
-          "url": "https://buildots.com/careers/58.579-F0.60F/"
-        },
-        {
-          "company": "Check Point",
-          "title": "Area Manager, U.S. Healthcare East",
-          "page_location": "Philadelphia PA, United States",
-          "url": "https://careers.checkpoint.com/jobs/2118454/area-manager-u-s-healthcare-east"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "hiBob",
-          "title": "Finops Lead Permanent | Israel",
-          "matched_phrase": "10+ years",
-          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/faa5807c-2256-4e74-9f3f-7e15e083d667"
-        },
-        {
-          "company": "hiBob",
-          "title": "Engineering Team Lead Permanent | Israel",
-          "matched_phrase": "10+ years of hands-on",
-          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/6232065a-200e-4026-8e83-928afd455252"
-        },
-        {
-          "company": "ICL Group",
-          "title": "ESG Global Reporting and Performance Manager",
-          "matched_phrase": "8+ years of experience",
-          "url": "https://careers.icl-group.com/job/Tel-Aviv-ESG-Global-Reporting-and-Performance-Manager/1371028057/"
-        },
-        {
-          "company": "nice",
-          "title": "Senior Product Manager Israel - Raanana",
-          "matched_phrase": "8+ years of experience",
-          "url": "https://boards.eu.greenhouse.io/nice/jobs/5043955101?gh_jid=5043955101"
-        },
-        {
-          "company": "Logica-it",
-          "title": "ראש/ת צוות תקשורת ואבטחת מידע אבטחת מידע גוש דן",
-          "matched_phrase": "לפחות 8 שנות ניסיון",
-          "url": "https://logica-it.com/jobs/21228/"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Cato Networks",
-          "url": "https://www.catonetworks.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Humanz",
-          "url": "https://www.humanz.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "IBM",
-          "url": "https://www.ibm.com/careers/search?q=israel",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 12,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Log-On Software",
-            "title": "דרוש/ה ראש/ת צוות פיתוח מערכות מידע לחברת ביטוח מובילה באזור המרכז",
-            "url": "https://b.log-on.com/job/information-systems-development-team-lead-insurance-center/",
-            "location": "Center / Israel",
-            "experience": "At least 3 years of experience in development team management and 2 years in Python development",
-            "text_snippet": "דרוש/ה ראש/ת צוות פיתוח מערכות מידע לחברת ביטוח מובילה באזור המרכז - לוג און | משרות ודרושים בהייטק\nClose Menu\nאיפוס בחירות\nכל התחומים\nAI ופיתוח מודלים\nתפקידים נוספים\nניהול פרויקטים וניתוח מערכות\nפיתוח מערכות AI\nDATA ויישום מערכות\nMachine Learning\nDeep Learning\nמגזר ביטחוני\nCustomer Success\nטכנאות מטוסים ואוויוניקה\nמערכות תקשורת ואלקטרוניקה\nבוגרי חיל האוויר\nבוגרי חיל התקשוב\nבוגרי חיל הים\nשיווק ופיתוח עסקי\nתשתיות, System ו-IT\nתמיכה טכנית\nאינטגרציה ובדיקות מערכת\nניהול פרויקטים וניהול תוכניות\nהנדסה ופיתוח\nאנטנות ומערכות RF\nאבטחת מידע וסייבר\nסייבר\nאפליקטיבי\nתשתיתי\nניהול אבטחת מידע\nאבטחת מידע ותקשו"
-          },
-          {
-            "company": "Logica-it",
-            "title": "מוביל/ה טכנולוגי/ת – מנהל/ת צוות פיתוח CRM תוכנה השפלה",
-            "url": "https://logica-it.com/jobs/21571/",
-            "location": "Rishon LeZion",
-            "experience": "3+ years in team management and 5+ years in CRM Dynamics",
-            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמוביל/ה טכנולוגי/ת – מנהל/ת צוות פיתוח CRM\nמספר משרה:\n21571\nהשפלה\nלארגון בריאות מוביל אנו מגייסים מוביל/ה טכנולוגי/ת – מנהל/ת צוות פיתוח\nמיקום: ראשון לציון, מודל עבודה היברידי\nתכולת התפקיד\nניהול צוות מפתחים כולל: ניהול תכנית עבודה שבועית לצוות והנחיה מקצועית, מעקב ובקרה  אחר לו\"ז ותכולות הפרויקטים\nהובלה טכנולוגית: ארכיטקטורת הפתרון, כתיבת מסמכי אפיון (\n), קידום טכנולוגיות חדשות, שדרוגים\nאחריות על תהליך הפיתוח במתודולוגית האגף, ביצוע\ncode review\nושיפור סטנדרט התוצרים של הצוות.\nתמיכה ותחזוקת המערכות"
-          },
-          {
-            "company": "PointFive",
-            "title": "Lead Endpoint Researcher Engineering Tel Aviv Hybrid Full-time",
-            "url": "https://www.pointfive.co/careers/6e1c4d79-a7c3-473d-bb25-c670dca0b3e4",
-            "location": "Tel Aviv",
-            "experience": "Not specified explicitly, technical lead role accepting 3-7 YOE range",
-            "text_snippet": "About PointFive\nPointFive finds the cost buried inside enterprise infrastructure, from the cloud to coding agents. We pioneered DeepWaste across cloud and data platforms, and we are now doing the same for AI token spend with TokenShift.\nFanatics, H&M, Hertz, Nubank, Citizens Bank and other Fortune 500 companies use PointFive to see and cut what their infrastructure and AI actually cost.\nWe have raised $96 million, most recently a\n$60 million Series B led by Accel\n. Engineering sits in Tel Aviv and our go-to-market team is focused on North America. PointFive Labs, our research arm, publishes or"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "apollo",
-            "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
-            "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
-            "location": "United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United States"
-          },
-          {
-            "company": "AllCloud",
-            "title": "CloudOps Technical Lead Other  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "Buildots",
-            "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
-            "url": "https://buildots.com/careers/58.579/",
-            "location": "Chicago, US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Chicago, US"
-          },
-          {
-            "company": "Buildots",
-            "title": "Global Travel Manager Full-time Austin, Texas Read more",
-            "url": "https://buildots.com/careers/58.579-F0.60F/",
-            "location": "Austin, US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Austin, US"
-          },
-          {
-            "company": "Check Point",
-            "title": "Area Manager, U.S. Healthcare East",
-            "url": "https://careers.checkpoint.com/jobs/2118454/area-manager-u-s-healthcare-east",
-            "location": "Philadelphia PA, United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Philadelphia PA, United States"
-          },
-          {
-            "company": "Check Point",
-            "title": "Area Manager, U.S. Healthcare East (Remote)",
-            "url": "https://careers.checkpoint.com/jobs/2385379/area-manager-u-s-healthcare-east-remote",
-            "location": "Atlanta GA, United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Atlanta GA, United States"
-          },
-          {
-            "company": "Daylight",
-            "title": "Regional Channel Manager - Central",
-            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009",
-            "location": "United States - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United States - Remote"
-          },
-          {
-            "company": "Daylight",
-            "title": "Regional Channel Manager - Northeast",
-            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487922009",
-            "location": "United States - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United States - Remote"
-          },
-          {
-            "company": "Daylight",
-            "title": "Regional Channel Manager - South",
-            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4532967009",
-            "location": "United States - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United States - Remote"
-          },
-          {
-            "company": "Daylight",
-            "title": "Regional Channel Manager - West",
-            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488001009",
-            "location": "United States - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United States - Remote"
-          }
-        ],
-        "final_approved_count": 2
-      },
-      "demoted_false_positives": [
-        {
-          "company": "PointFive",
-          "title": "Lead Endpoint Researcher Engineering Tel Aviv Hybrid Full-time",
-          "url": "https://www.pointfive.co/careers/6e1c4d79-a7c3-473d-bb25-c670dca0b3e4",
-          "location": "Tel Aviv",
-          "experience": "Not specified explicitly, technical lead role accepting 3-7 YOE range",
-          "text_snippet": "About PointFive\nPointFive finds the cost buried inside enterprise infrastructure, from the cloud to coding agents. We pioneered DeepWaste across cloud and data platforms, and we are now doing the same for AI token spend with TokenShift.\nFanatics, H&M, Hertz, Nubank, Citizens Bank and other Fortune 500 companies use PointFive to see and cut what their infrastructure and AI actually cost.\nWe have raised $96 million, most recently a\n$60 million Series B led by Accel\n. Engineering sits in Tel Aviv and our go-to-market team is focused on North America. PointFive Labs, our research arm, publishes or",
-          "reason": "Role is 'Endpoint Researcher', which falls under security research rather than the allowed software/tech lead target roles.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "ריצת הקרולר הניבה אחוז הצלחה סביר בסריקת אתרים (273 מתוך 338 חברות), אך סבלה מכשלים תפעולטיים משמעותיים: 65 חברות נכשלו בסריקה (במיוחד שגיאות 403 ו-429) ו-5 אתרים נפלו על בעיות SPA. בנוסף, מודל ה-AI אישר משרה אחת שלא עמדה בהגדרות תפקיד היעד (Endpoint Researcher), מה שמצביע על צורך הידוק בסינון או בבדיקות הבקרה.",
-      "recommendations": [
-        "יש להוסיף מנגנון השהייה (Rate Limiting / Backoff) או רוטציית פרוקסי כדי לצמצם את 33 שגיאות הגישה (403 ו-429) שגרמו לאובדן חברות פוטנציאליות.",
-        "יש לשדרג את יכולות ה-SPA של הקرולר (למשל שימוש רחב יותר ב-Playwright במקום HTML) כדי לפתור את 5 אתרי ה-SPA שנכשלו לחלוטין בהחזרת קישורים.",
-        "יש לעדכן את פרומפט הסינון של ה-AI או להוסיף חוקי Post-processing קשיחים כדי למנוע אישור שגוי של תפקידים מחקריים כמו Endpoint Researcher שאינם נכללים ב-target_roles.",
-        "מומלץ לבחון את 51 המשרות שנפסלו בשער המיקום (location_gate) לוודא שאין משרות בישראל שנפלו בטעות עקב פורמט מיקום שAnnon לא זיהה נכון."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Meets all criteria: specific Software Team Lead role, matches target roles, requires 3+ years experience fitting the 3-7 range, and located in Center/Israel."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Meets all criteria: specific Tech Lead / Development Team Manager role, fits target roles, requires 3+ years experience, and located in Rishon LeZion, Israel."
-        },
-        {
-          "job_index": 3,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Role is 'Endpoint Researcher', which falls under security research rather than the allowed software/tech lead target roles."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-06T00:13:21.585225+00:00",
       "status": "completed",
@@ -1550,6 +1245,283 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "Target role is Data Science Team Lead, which falls under excluded_roles ('Data Science')."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-08T18:38:44.006412+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 338,
+        "successful_scrapes": 276,
+        "failed_scrapes": 62,
+        "scrape_methods": {
+          "ats_api": 15,
+          "html": 258,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 23,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 9,
+          "SPA": 7,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 5,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 192,
+        "unseen_candidates": 156,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 15,
+        "rejected_location_gate": 55,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Technical Lead Other  ·  Full-time",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all"
+        },
+        {
+          "company": "Buildots",
+          "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
+          "page_location": "Chicago, US",
+          "url": "https://buildots.com/careers/58.579/"
+        },
+        {
+          "company": "Buildots",
+          "title": "Global Travel Manager Full-time Austin, Texas Read more",
+          "page_location": "Austin, US",
+          "url": "https://buildots.com/careers/58.579-F0.60F/"
+        },
+        {
+          "company": "Daylight",
+          "title": "Regional Channel Manager - Central",
+          "page_location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009"
+        },
+        {
+          "company": "Daylight",
+          "title": "Regional Channel Manager - Northeast",
+          "page_location": "United States - Remote",
+          "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487922009"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Dialog",
+          "title": "AUTOMATION TEAM LEADER",
+          "matched_phrase": "10+ שנים",
+          "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader"
+        },
+        {
+          "company": "Dialog",
+          "title": "ראש צוות מכונות",
+          "matched_phrase": "לפחות 10 שנות ניסיון",
+          "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer"
+        },
+        {
+          "company": "hiBob",
+          "title": "Finops Lead Permanent | Israel",
+          "matched_phrase": "10+ years",
+          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/faa5807c-2256-4e74-9f3f-7e15e083d667"
+        },
+        {
+          "company": "hiBob",
+          "title": "Engineering Team Lead Permanent | Israel",
+          "matched_phrase": "10+ years of hands-on",
+          "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/6232065a-200e-4026-8e83-928afd455252"
+        },
+        {
+          "company": "ICL Group",
+          "title": "ESG Global Reporting and Performance Manager",
+          "matched_phrase": "8+ years of experience",
+          "url": "https://careers.icl-group.com/job/Tel-Aviv-ESG-Global-Reporting-and-Performance-Manager/1371028057/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "IBM",
+          "url": "https://www.ibm.com/careers/search?q=israel",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Humanz",
+          "url": "https://www.humanz.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 11,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Legit Security",
+            "title": "Engineering Team Lead",
+            "url": "https://www.comeet.com/jobs/legitsecurity.com/37.004/software-eng-team-lead/6A.37E",
+            "location": "Israel",
+            "experience": "5+ years of software engineering experience, 1+ year as a Team Lead",
+            "text_snippet": "Software Eng Team Lead at Legit Security\nLegit Security\nAll Jobs\nSoftware Eng Team Lead\nEngineering\nIsrael\nDescription\nWe are a well-funded cybersecurity startup backed by top tier VCs. Our mission is to solve some of the most challenging problems in the security of software– how to make AI-first organizations release applications fast and stay secure, leveraging AI agents to create secure code and fix vulnerabilities.\nWe are in a fast-growing, new space and looking to lead this new era of application security where AI write code.\nThe Role\nWe are looking for an experienced Engineering Team Lea"
+          },
+          {
+            "company": "Sygnia",
+            "title": "Advanced Monitoring Team Leader",
+            "url": "https://www.sygnia.co/careers/co/israel/E0.677/advanced-monitoring-team-leader/all",
+            "location": "Tel Aviv",
+            "experience": "Team leader role accepting mid-to-senior profiles",
+            "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading- edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security "
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AllCloud",
+            "title": "CloudOps Technical Lead Other  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/26.478/cloudops-technical-lead/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "Buildots",
+            "title": "Global Travel Manager Full-time Chicago, Illinois Read more",
+            "url": "https://buildots.com/careers/58.579/",
+            "location": "Chicago, US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Chicago, US"
+          },
+          {
+            "company": "Buildots",
+            "title": "Global Travel Manager Full-time Austin, Texas Read more",
+            "url": "https://buildots.com/careers/58.579-F0.60F/",
+            "location": "Austin, US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Austin, US"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - Central",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487856009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - Northeast",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4487922009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - South",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4532967009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Daylight",
+            "title": "Regional Channel Manager - West",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488001009",
+            "location": "United States - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States - Remote"
+          },
+          {
+            "company": "Dialog",
+            "title": "AUTOMATION TEAM LEADER",
+            "url": "https://www.dialog.co.il/high-tech/jobs/qa/automation-team-leader",
+            "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 7: 10+ שנים"
+          },
+          {
+            "company": "Dialog",
+            "title": "ראש צוות מכונות",
+            "url": "https://www.dialog.co.il/high-tech/jobs/mechanical-engineering/lead-systems-engineer",
+            "location": "להעביר את זה הלאהבווטסאפבמייל / להעביר את זה הלאהבווטסאפבמייל",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 7: לפחות 10 שנות ניסיון"
+          },
+          {
+            "company": "apollo",
+            "title": "Account Manager, Mid-Market Account Manager, Mid-Market • US - Remote Apply",
+            "url": "https://jobs.ashbyhq.com/apollo/84156802-2623-4212-969b-564a603f98d3",
+            "location": "United States",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United States"
+          }
+        ],
+        "final_approved_count": 1
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Sygnia",
+          "title": "Advanced Monitoring Team Leader",
+          "url": "https://www.sygnia.co/careers/co/israel/E0.677/advanced-monitoring-team-leader/all",
+          "location": "Tel Aviv",
+          "experience": "Team leader role accepting mid-to-senior profiles",
+          "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading- edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security ",
+          "reason": "Matches target role Advanced Monitoring Team Leader, experience text accepts mid-to-senior profiles within range, located in Tel Aviv (Israel), and is a specific vacancy.",
+          "failed_checks": [
+            "is_single_specific_job"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה מצביעה על יעילות מסוימת בסינון משרות מחוץ לישראל ובטווח הניסיון, אך סובלת מכשלים משמעותיים: 62 כישלונות סריקה (מתוכם 23 שגיאות 403 ו-9 שגיאות 429) מעידים על חסימת אתרים ואתגרי Rate Limit. בנוסף, יש נפילות בטעינת אתרי SPA (כגון IBM ו-Elbit) שלא החזירו קישורים למשרות לאחר רינדור.",
+      "recommendations": [
+        "יש להוסיף מנגנון השהיה (Delay) ורוטציית כתובות IP או User-Agents כדי לצמצם את 23 שגיאות ה-403 ו-9 שגיאות ה-429 שנצפו בסינון.",
+        "נדרש לשפר את מנוע הרינדור של אתרי SPA (כגון Elbit ו-IBM המופיעים ב-spa_failures_sample), שכן הם לא החזירו קישורים כלל לאחר רינדור.",
+        "מומלץ להרחיב ולהתאים את זיהוי המיקום עבור אתרים ישראליים המשתמשים בטקסט בעברית בלבד (כמו בדוגמאות של Dialog), למניעת תקלות בחילוץ מיקום.",
+        "יש לבחון את 62 כישלונות הסריקה (סקראפינג) כדי לוודא שחברות מרכזיות לא מפספסות לחלוטין את שלב איסוף המשרות."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Matches target role Engineering Team Lead, requires 5+ years total / 1+ as lead which fits the 3-7 range well, located in Israel, and is a specific valid vacancy."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_join": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Matches target role Advanced Monitoring Team Leader, experience text accepts mid-to-senior profiles within range, located in Tel Aviv (Israel), and is a specific vacancy."
         }
       ],
       "audit_status": "completed"
